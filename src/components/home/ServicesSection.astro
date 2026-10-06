@@ -1,5 +1,9 @@
 ---
 import services from "@/data/services.json";
+import { ArrowRight } from "@lucide/astro";
+
+// The home page previews three; the full list lives on /layanan.
+const featured = services.slice(0, 3);
 ---
 
 <section id="layanan" class="bg-white py-20 lg:py-28 px-6">
@@ -13,7 +17,7 @@ import services from "@/data/services.json";
       <h2
         class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-amani-blue-dark tracking-tight mb-5"
       >
-        Semua jenis karpet, satu tempat cuci
+        Semua jenis karpet hanya dalam satu tempat cuci
       </h2>
       <p class="text-slate-600 text-lg leading-relaxed">
         Setiap jenis karpet punya cara cuci yang berbeda. Kami menyesuaikan
@@ -24,28 +28,45 @@ import services from "@/data/services.json";
 
     <div class="grid gap-10 md:grid-cols-3">
       {
-        services.map((s) => (
-          <article class="text-center">
-            <div class="aspect-[4/5] rounded-3xl overflow-hidden bg-slate-100 mb-6">
+        featured.map((s) => (
+          <article class="group relative text-center">
+            <div class="aspect-4/5 rounded-3xl overflow-hidden bg-slate-100 mb-6">
               <img
                 src={`${s.image}?w=800&q=80&auto=format&fit=crop`}
                 alt={s.alt}
                 width="800"
                 height="1000"
                 loading="lazy"
-                class="w-full h-full object-cover"
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </div>
             <p class="text-sm font-semibold text-amani-blue-light mb-2">
               {s.type}
             </p>
-            <h3 class="text-2xl font-bold text-amani-blue-dark mb-3">{s.name}</h3>
+            <h3 class="text-2xl font-bold text-amani-blue-dark mb-3">
+              {/* Stretched link: the whole card opens the service page. */}
+              <a
+                href={`/layanan/${s.id}/`}
+                class="after:absolute after:inset-0 group-hover:text-amani-blue-light-700 transition-colors"
+              >
+                {s.name}
+              </a>
+            </h3>
             <p class="text-slate-600 leading-relaxed max-w-sm mx-auto">
               {s.desc}
             </p>
           </article>
         ))
       }
+    </div>
+
+    <div class="mt-14 text-center">
+      <a
+        href="/layanan/"
+        class="inline-flex items-center justify-center gap-2 bg-amani-blue text-white px-8 py-4 rounded-full font-bold hover:bg-amani-blue-dark transition-colors"
+      >
+        Lihat semua layanan <ArrowRight class="size-5" />
+      </a>
     </div>
   </div>
 </section>

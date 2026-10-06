@@ -1,26 +1,135 @@
 [
   {
-    "id": "karpet-tipis",
+    "id": "cuci-karpet-tipis",
     "type": "Rumah & Kantor",
     "name": "Karpet Tipis",
     "desc": "Karpet permadani, karpet bulu pendek, dan karpet ruang tamu. Dicuci lembut agar warna dan motif tetap terjaga.",
     "image": "https://images.unsplash.com/photo-1693147119746-381a5c1917fe",
-    "alt": "Karpet tipis bermotif merah yang terhampar di lantai"
+    "alt": "Karpet tipis bermotif merah yang terhampar di lantai",
+    "title": "Cuci Karpet Tipis di Sukabumi, Antar Jemput Gratis",
+    "metaDescription": "Laundry karpet tipis di Sukabumi: permadani, karpet bulu pendek, dan karpet ruang tamu dicuci lembut dengan mesin khusus. Gratis antar jemput, pesan via WhatsApp.",
+    "intro": "Karpet tipis adalah karpet yang paling sering dipakai sehari-hari, jadi paling cepat menyimpan debu, remah makanan, dan bau. Kami mencucinya dengan tekanan dan deterjen yang disesuaikan agar kotoran terangkat tanpa membuat warna pudar atau motif luntur.",
+    "suitableFor": [
+      "Karpet permadani dan karpet motif",
+      "Karpet bulu pendek ruang tamu",
+      "Karpet kamar tidur dan ruang keluarga",
+      "Karpet karakter anak",
+      "Karpet lantai kantor kecil"
+    ],
+    "highlights": [
+      "Uji luntur warna sebelum dicuci",
+      "Sikat lembut agar serat dan motif tidak rusak",
+      "Pengeringan sampai tuntas, tidak apek",
+      "Diantar kembali dalam keadaan tergulung rapi"
+    ],
+    "faq": [
+      {
+        "q": "Apakah warna karpet permadani bisa luntur saat dicuci?",
+        "a": "Sebelum dicuci, kami menguji sebagian kecil karpet untuk melihat apakah warnanya mudah luntur. Hasil uji itu menentukan jenis deterjen dan suhu air yang dipakai, sehingga risiko luntur bisa ditekan."
+      },
+      {
+        "q": "Bisakah noda lama seperti bekas teh atau kopi dihilangkan?",
+        "a": "Sebagian besar noda minuman bisa diangkat dengan perlakuan khusus sebelum pencucian utama. Noda yang sudah bertahun-tahun atau terkena pemutih kadang hanya bisa disamarkan; tim kami akan memberi tahu kondisinya saat karpet diperiksa."
+      }
+    ]
   },
   {
-    "id": "karpet-tebal",
+    "id": "cuci-karpet-tebal",
     "type": "Bulu Tebal & Shaggy",
     "name": "Karpet Tebal",
     "desc": "Karpet shaggy, karpet bulu panjang, dan karpet bayi. Dibersihkan sampai ke serat terdalam, dikeringkan sampai benar-benar kering.",
     "image": "https://images.unsplash.com/photo-1647553403035-abd0637ef238",
-    "alt": "Serat karpet bulu tebal berwarna biru dilihat dari dekat"
+    "alt": "Serat karpet bulu tebal berwarna biru dilihat dari dekat",
+    "title": "Cuci Karpet Tebal & Shaggy di Sukabumi",
+    "metaDescription": "Laundry karpet tebal dan shaggy di Sukabumi. Dicuci sampai ke serat terdalam dan dikeringkan tuntas agar tidak bau apek. Antar jemput gratis.",
+    "intro": "Karpet bulu tebal menahan debu, tungau, dan sisa air jauh lebih banyak daripada karpet tipis. Kalau dicuci di rumah, bagian dalamnya sering tidak benar-benar kering dan akhirnya berbau apek. Kami membilasnya sampai ke dasar serat lalu mengeringkannya sampai tuntas.",
+    "suitableFor": [
+      "Karpet shaggy dan karpet bulu panjang",
+      "Karpet bulu lembut ruang keluarga",
+      "Karpet bayi dan karpet bermain anak",
+      "Karpet tebal kamar tidur"
+    ],
+    "highlights": [
+      "Pembilasan berulang sampai air bilasan jernih",
+      "Deterjen aman untuk anak dan bayi",
+      "Pengeringan khusus untuk karpet tebal",
+      "Bulu disisir kembali agar terasa lembut"
+    ],
+    "faq": [
+      {
+        "q": "Kenapa karpet tebal sering bau apek setelah dicuci sendiri?",
+        "a": "Bagian bawah serat karpet tebal menyimpan banyak air. Jika tidak kering sempurna, jamur dan bakteri tumbuh dan menimbulkan bau apek. Karena itu kami tidak mengantar karpet sebelum benar-benar kering."
+      },
+      {
+        "q": "Apakah aman untuk karpet yang dipakai bayi?",
+        "a": "Aman. Untuk karpet bayi kami memakai deterjen yang lembut dan membilasnya berulang kali agar tidak ada sisa sabun yang menempel di serat."
+      }
+    ]
   },
   {
-    "id": "karpet-masjid",
+    "id": "cuci-karpet-masjid",
     "type": "Masjid & Musala",
     "name": "Karpet Masjid",
     "desc": "Karpet sajadah roll dan karpet masjid ukuran besar. Kami jemput, cuci, dan pasang kembali tanpa mengganggu jadwal salat.",
     "image": "https://images.unsplash.com/photo-1582574736964-02de9666c77f",
-    "alt": "Karpet merah memanjang di dalam ruang salat masjid"
+    "alt": "Karpet merah memanjang di dalam ruang salat masjid",
+    "title": "Cuci Karpet Masjid & Musala di Sukabumi",
+    "metaDescription": "Jasa cuci karpet masjid dan musala di Sukabumi. Karpet sajadah roll ukuran besar dijemput, dicuci, dan dipasang kembali tanpa mengganggu jadwal salat.",
+    "intro": "Karpet masjid dipakai ratusan jemaah setiap minggu, sehingga debu, keringat, dan bau mudah menumpuk. Kami menangani karpet sajadah roll dalam jumlah besar, mengatur jadwal penjemputan bersama pengurus DKM, dan memasangnya kembali sebelum waktu salat berikutnya.",
+    "suitableFor": [
+      "Karpet sajadah roll masjid",
+      "Karpet musala dan surau",
+      "Karpet aula dan majelis taklim",
+      "Sajadah lembaran dalam jumlah banyak"
+    ],
+    "highlights": [
+      "Jadwal diatur bersama pengurus DKM",
+      "Bongkar dan pasang kembali oleh tim kami",
+      "Mesin berkapasitas besar untuk karpet panjang",
+      "Wangi lembut yang tidak mengganggu kekhusyukan"
+    ],
+    "faq": [
+      {
+        "q": "Apakah salat berjamaah terganggu selama karpet dicuci?",
+        "a": "Kami menyusun jadwal bersama pengurus masjid. Karpet bisa dicuci bertahap per bagian, sehingga ruang salat tetap bisa dipakai."
+      },
+      {
+        "q": "Berapa panjang karpet masjid yang bisa ditangani?",
+        "a": "Kami sudah menangani karpet masjid puluhan meter dalam satu kali pengerjaan. Kirimkan ukuran dan jumlah gulungan lewat WhatsApp agar kami bisa menyiapkan armada dan jadwalnya."
+      }
+    ]
+  },
+  {
+    "id": "cuci-karpet-kantor-hotel",
+    "type": "Kantor, Hotel & Kos",
+    "name": "Karpet Kantor & Hotel",
+    "desc": "Karpet roll kantor, karpet lobi dan kamar hotel, hingga karpet kamar kos. Bisa dijadwalkan rutin agar ruangan selalu bersih.",
+    "image": "https://images.unsplash.com/photo-1711563880414-c3be6fdedc2d",
+    "alt": "Gulungan karpet kantor yang sudah dicuci dan siap diantar",
+    "title": "Cuci Karpet Kantor, Hotel & Kos di Sukabumi",
+    "metaDescription": "Laundry karpet kantor, hotel, dan kos di Sukabumi. Karpet roll, karpet lobi, dan karpet kamar dicuci dengan jadwal rutin. Gratis antar jemput.",
+    "intro": "Karpet di kantor, hotel, dan rumah kos dilewati banyak orang setiap hari. Noda kopi, debu sepatu, dan bau ruangan ber-AC membuat karpet cepat kusam. Kami menangani karpet dalam jumlah banyak dan bisa menjadwalkan pencucian rutin agar ruangan tetap bersih dan tamu tetap nyaman.",
+    "suitableFor": [
+      "Karpet roll ruang kantor dan ruang rapat",
+      "Karpet lobi, koridor, dan kamar hotel",
+      "Karpet kamar kos dan kontrakan",
+      "Karpet aula dan ruang serbaguna"
+    ],
+    "highlights": [
+      "Bisa dijadwalkan rutin per bulan",
+      "Penanganan noda kopi dan noda sepatu",
+      "Pengerjaan cepat untuk jumlah banyak",
+      "Satu narahubung untuk semua karpet Anda"
+    ],
+    "faq": [
+      {
+        "q": "Bisakah karpet kantor dicuci tanpa mengganggu jam kerja?",
+        "a": "Bisa. Penjemputan dan pemasangan kembali dapat dijadwalkan di luar jam kerja atau pada akhir pekan sesuai kesepakatan."
+      },
+      {
+        "q": "Apakah tersedia langganan cuci karpet rutin?",
+        "a": "Tersedia. Pemilik kos, hotel, dan kantor bisa menjadwalkan pencucian rutin. Hubungi kami lewat WhatsApp untuk membicarakan jadwal dan jumlah karpetnya."
+      }
+    ]
   }
 ]

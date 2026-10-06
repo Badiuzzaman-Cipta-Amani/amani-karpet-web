@@ -1,0 +1,190 @@
+---
+import type { GetStaticPaths } from "astro";
+import MainLayout from "@/layouts/MainLayout.astro";
+import Navbar from "@/components/base/Navbar.astro";
+import Footer from "@/components/base/Footer.astro";
+import PageHero from "@/components/shared/PageHero.astro";
+import ProcessSection from "@/components/shared/ProcessSection.astro";
+import FaqSection from "@/components/shared/FaqSection.astro";
+import CTASection from "@/components/home/CTASection.astro";
+import services from "@/data/services.json";
+import { whatsappUrl } from "@/utils/whatsapp";
+import {
+  breadcrumbSchema,
+  faqSchema,
+  serviceId,
+  serviceSchema,
+  websiteRef,
+  SITE,
+} from "@/constants/jsonld";
+import { Whatsapp } from "simple-icons-astro";
+import { ArrowRight, Check, Truck } from "@lucide/astro";
+
+export const getStaticPaths = (() =>
+  services.map((service) => ({
+    params: { slug: service.id },
+    props: { service },
+  }))) satisfies GetStaticPaths;
+
+const { service } = Astro.props;
+const others = services.filter((s) => s.id !== service.id);
+const url = `${SITE}/layanan/${service.id}/`;
+const breadcrumbs = [
+  { name: "Beranda", url: "/" },
+  { name: "Layanan", url: "/layanan/" },
+  { name: `Cuci ${service.name}`, url: `/layanan/${service.id}/` },
+];
+const waUrl = whatsappUrl(
+  `Halo Amani Laundry Karpet, saya mau pesan layanan cuci ${service.name.toLowerCase()}.`,
+);
+const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
+---
+
+<MainLayout
+  title={service.title}
+  description={service.metaDescription}
+  ogImage={image}
+  ogImageAlt={service.alt}
+  schema={[
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: service.title,
+      description: service.metaDescription,
+      inLanguage: "id-ID",
+      isPartOf: websiteRef,
+      mainEntity: { "@id": serviceId(service.id) },
+    },
+    serviceSchema(service),
+    breadcrumbSchema(breadcrumbs),
+    faqSchema(service.faq),
+  ]}
+>
+  <Navbar currentPage="layanan" />
+  <main>
+    <PageHero
+      title={`Cuci ${service.name} Sukabumi`}
+      eyebrow={service.type}
+      description={service.desc}
+      breadcrumbs={breadcrumbs}
+      image={{
+        src: `${service.image}?w=1920&q=75&auto=format&fit=crop`,
+        alt: service.alt,
+      }}
+    >
+      <div class="flex flex-col sm:flex-row gap-4 mt-9">
+        <a
+          href={waUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-2.5 bg-amani-yellow text-amani-blue-dark px-8 py-4 rounded-full font-bold hover:bg-amani-yellow-300 transition-colors"
+        >
+          <Whatsapp class="size-5" /> Pesan via WhatsApp
+        </a>
+        <span class="inline-flex items-center gap-2 text-white/85 text-sm">
+          <Truck class="size-5 text-amani-yellow" /> Gratis antar jemput area Sukabumi
+        </span>
+      </div>
+    </PageHero>
+
+    <section class="bg-white py-20 lg:py-28 px-6">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-[1.1fr_1fr] gap-14 lg:gap-20 items-start">
+        <div>
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-amani-blue-dark tracking-tight mb-6"
+          >
+            Kenapa {service.name.toLowerCase()} perlu dicuci secara khusus
+          </h2>
+          <p class="text-slate-600 text-lg leading-relaxed mb-10">{service.intro}</p>
+
+          <div class="grid sm:grid-cols-2 gap-8">
+            <div>
+              <h3 class="font-bold text-lg text-amani-blue-dark mb-4">Cocok untuk</h3>
+              <ul class="space-y-3">
+                {
+                  service.suitableFor.map((item) => (
+                    <li class="flex items-start gap-3 text-slate-700">
+                      <span class="mt-0.5 size-5 rounded-full bg-amani-blue-50 text-amani-blue flex items-center justify-center shrink-0">
+                        <Check class="size-3" />
+                      </span>
+                      {item}
+                    </li>
+                  ))
+                }
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg text-amani-blue-dark mb-4">Yang Anda dapatkan</h3>
+              <ul class="space-y-3">
+                {
+                  service.highlights.map((item) => (
+                    <li class="flex items-start gap-3 text-slate-700">
+                      <span class="mt-0.5 size-5 rounded-full bg-amani-yellow text-amani-blue-dark flex items-center justify-center shrink-0">
+                        <Check class="size-3" />
+                      </span>
+                      {item}
+                    </li>
+                  ))
+                }
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="aspect-4/5 rounded-3xl overflow-hidden bg-slate-100 lg:sticky lg:top-28">
+          <img
+            src={image}
+            alt={service.alt}
+            width="1200"
+            height="1500"
+            loading="lazy"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+    </section>
+
+    <ProcessSection title={`Alur cuci ${service.name.toLowerCase()} dengan antar jemput gratis`} />
+
+    <FaqSection
+      items={service.faq}
+      title={`Tanya jawab cuci ${service.name.toLowerCase()}`}
+    />
+
+    <section class="bg-white py-20 px-6">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-amani-blue-dark tracking-tight mb-8">
+          Layanan laundry karpet lainnya
+        </h2>
+        <div class="grid gap-5 md:grid-cols-3">
+          {
+            others.map((s) => (
+              <a
+                href={`/layanan/${s.id}/`}
+                class="group flex items-center gap-4 rounded-2xl border border-slate-200 p-4 hover:border-amani-blue-200 transition-colors"
+              >
+                <img
+                  src={`${s.image}?w=200&q=80&auto=format&fit=crop`}
+                  alt=""
+                  width="200"
+                  height="200"
+                  loading="lazy"
+                  class="size-16 rounded-xl object-cover shrink-0"
+                />
+                <span class="flex-1">
+                  <span class="block text-xs font-semibold text-amani-blue-light">{s.type}</span>
+                  <span class="block font-bold text-amani-blue-dark">Cuci {s.name}</span>
+                </span>
+                <ArrowRight class="size-5 text-amani-blue transition-transform group-hover:translate-x-1" />
+              </a>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</MainLayout>

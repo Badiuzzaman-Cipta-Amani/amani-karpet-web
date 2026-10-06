@@ -8,7 +8,7 @@ import { defineConfig } from "astro/config"
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://amanilaundry.net",
+  site: "https://amanikarpet.net",
   integrations: [vue(), sitemap(), robotsTxt(), partytown()],
   vite: {
     plugins: [tailwindcss()],

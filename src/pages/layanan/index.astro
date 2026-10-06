@@ -1,0 +1,108 @@
+---
+import MainLayout from "@/layouts/MainLayout.astro";
+import Navbar from "@/components/base/Navbar.astro";
+import Footer from "@/components/base/Footer.astro";
+import PageHero from "@/components/shared/PageHero.astro";
+import ProcessSection from "@/components/shared/ProcessSection.astro";
+import CTASection from "@/components/home/CTASection.astro";
+import services from "@/data/services.json";
+import {
+  breadcrumbSchema,
+  serviceId,
+  serviceSchema,
+  websiteRef,
+  SITE,
+} from "@/constants/jsonld";
+import { ArrowRight, Check } from "@lucide/astro";
+
+const title = "Layanan Laundry Karpet Sukabumi";
+const description =
+  "Daftar layanan laundry karpet Sukabumi dari Amani: cuci karpet tipis, karpet tebal, karpet masjid, serta karpet kantor dan hotel. Semua dengan antar jemput gratis.";
+const breadcrumbs = [
+  { name: "Beranda", url: "/" },
+  { name: "Layanan", url: "/layanan/" },
+];
+---
+
+<MainLayout
+  title={title}
+  description={description}
+  schema={[
+    {
+      "@type": "CollectionPage",
+      "@id": `${SITE}/layanan/#webpage`,
+      url: `${SITE}/layanan/`,
+      name: title,
+      description,
+      inLanguage: "id-ID",
+      isPartOf: websiteRef,
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: services.map((s, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          url: `${SITE}/layanan/${s.id}/`,
+          item: { "@id": serviceId(s.id) },
+        })),
+      },
+    },
+    ...services.map(serviceSchema),
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <Navbar currentPage="layanan" />
+  <main>
+    <PageHero
+      title="Layanan laundry karpet Sukabumi untuk semua jenis karpet"
+      eyebrow="Layanan Kami"
+      description="Setiap jenis karpet punya cara cuci yang berbeda. Pilih layanan sesuai karpet Anda; semuanya sudah termasuk antar jemput gratis untuk area Sukabumi."
+      breadcrumbs={breadcrumbs}
+    />
+
+    <section class="bg-white py-20 lg:py-28 px-6">
+      <div class="max-w-7xl mx-auto grid gap-8 md:grid-cols-2">
+        {
+          services.map((s) => (
+            <article class="group relative flex flex-col sm:flex-row gap-6 rounded-3xl border border-slate-200 p-5 hover:border-amani-blue-200 hover:shadow-[0_8px_30px_rgba(15,31,74,0.08)] transition">
+              <div class="sm:w-44 shrink-0 aspect-4/3 sm:aspect-auto rounded-2xl overflow-hidden bg-slate-100">
+                <img
+                  src={`${s.image}?w=600&q=80&auto=format&fit=crop`}
+                  alt={s.alt}
+                  width="600"
+                  height="600"
+                  loading="lazy"
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="flex flex-col">
+                <p class="text-sm font-semibold text-amani-blue-light mb-1">{s.type}</p>
+                <h2 class="text-2xl font-bold text-amani-blue-dark mb-3">
+                  <a href={`/layanan/${s.id}/`} class="after:absolute after:inset-0">
+                    Cuci {s.name}
+                  </a>
+                </h2>
+                <p class="text-slate-600 leading-relaxed mb-4">{s.desc}</p>
+                <ul class="space-y-1.5 mb-5">
+                  {s.highlights.slice(0, 2).map((h) => (
+                    <li class="flex items-center gap-2 text-sm text-amani-blue-dark font-medium">
+                      <Check class="size-4 text-amani-blue-light-600 shrink-0" />
+                      {h}
+                    </li>
+                  ))}
+                </ul>
+                <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-amani-blue-light-700">
+                  Lihat detail layanan
+                  <ArrowRight class="size-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <ProcessSection />
+    <CTASection />
+  </main>
+  <Footer />
+</MainLayout>

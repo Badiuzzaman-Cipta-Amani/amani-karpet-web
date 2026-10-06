@@ -1,0 +1,92 @@
+---
+import { getCollection } from "astro:content";
+import MainLayout from "@/layouts/MainLayout.astro";
+import Navbar from "@/components/base/Navbar.astro";
+import Footer from "@/components/base/Footer.astro";
+import PageHero from "@/components/shared/PageHero.astro";
+import CTASection from "@/components/home/CTASection.astro";
+import { breadcrumbSchema, businessRef, websiteRef, SITE } from "@/constants/jsonld";
+import { articleImage, byNewest, formatDate, readingMinutes } from "@/utils/article";
+import { ArrowRight } from "@lucide/astro";
+
+const articles = (await getCollection("artikel")).sort(byNewest);
+const title = "Artikel Tips Perawatan Karpet & Laundry Karpet Sukabumi";
+const description =
+  "Kumpulan artikel seputar laundry karpet Sukabumi: tips merawat karpet, menghilangkan bau apek, jadwal cuci karpet, hingga cara kerja laundry antar jemput gratis.";
+const breadcrumbs = [
+  { name: "Beranda", url: "/" },
+  { name: "Artikel", url: "/artikel/" },
+];
+---
+
+<MainLayout
+  title={title}
+  description={description}
+  schema={[
+    {
+      "@type": "Blog",
+      "@id": `${SITE}/artikel/#blog`,
+      url: `${SITE}/artikel/`,
+      name: title,
+      description,
+      inLanguage: "id-ID",
+      isPartOf: websiteRef,
+      publisher: businessRef,
+      blogPost: articles.map((a) => ({ "@id": `${SITE}/artikel/${a.id}/#article` })),
+    },
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <Navbar currentPage="artikel" />
+  <main>
+    <PageHero
+      title="Artikel seputar perawatan karpet"
+      eyebrow="Artikel"
+      description="Tips merawat karpet di rumah, kantor, dan masjid, ditulis oleh tim Amani Laundry Karpet berdasarkan pengalaman mencuci karpet setiap hari di Sukabumi."
+      breadcrumbs={breadcrumbs}
+    />
+
+    <section class="bg-white py-20 lg:py-28 px-6">
+      <div class="max-w-7xl mx-auto grid gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3">
+        {
+          articles.map((a, i) => (
+            <article class={`group relative flex flex-col ${i === 0 ? "md:col-span-2 lg:col-span-3 lg:flex-row lg:items-center lg:gap-12" : ""}`}>
+              <div class={`aspect-16/10 rounded-3xl overflow-hidden bg-slate-100 mb-6 ${i === 0 ? "lg:mb-0 lg:w-3/5 shrink-0" : ""}`}>
+                <img
+                  src={articleImage(a, i === 0 ? 1200 : 800)}
+                  alt={a.data.imageAlt}
+                  width={i === 0 ? 1200 : 800}
+                  height={i === 0 ? 750 : 500}
+                  loading={i === 0 ? "eager" : "lazy"}
+                  class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div class="flex flex-col flex-1">
+                <p class="text-sm text-slate-500 mb-3">
+                  <time datetime={a.data.publishedAt.toISOString()}>
+                    {formatDate(a.data.publishedAt)}
+                  </time>
+                  {" · "}
+                  {readingMinutes(a.body)} menit baca
+                </p>
+                <h2 class={`font-bold text-amani-blue-dark leading-snug mb-3 group-hover:text-amani-blue-light-700 transition-colors ${i === 0 ? "text-2xl sm:text-3xl lg:text-4xl" : "text-xl"}`}>
+                  <a href={`/artikel/${a.id}/`} class="after:absolute after:inset-0">
+                    {a.data.title}
+                  </a>
+                </h2>
+                <p class="text-slate-600 leading-relaxed mb-5">{a.data.description}</p>
+                <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-bold text-amani-blue-light-700">
+                  Baca selengkapnya
+                  <ArrowRight class="size-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</MainLayout>

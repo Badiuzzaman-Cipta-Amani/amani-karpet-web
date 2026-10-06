@@ -1,0 +1,206 @@
+---
+import MainLayout from "@/layouts/MainLayout.astro";
+import Navbar from "@/components/base/Navbar.astro";
+import Footer from "@/components/base/Footer.astro";
+import PageHero from "@/components/shared/PageHero.astro";
+import ProcessSection from "@/components/shared/ProcessSection.astro";
+import StatsSection from "@/components/home/StatsSection.astro";
+import CTASection from "@/components/home/CTASection.astro";
+import { company } from "@/data/common.json";
+import {
+  breadcrumbSchema,
+  businessRef,
+  websiteRef,
+  PARENT_SITE,
+  SITE,
+} from "@/constants/jsonld";
+import { ShieldCheck, Truck, Sparkles, HeartHandshake, MapPin, Clock } from "@lucide/astro";
+
+const title = "Tentang Kami: Laundry Karpet Sukabumi Terpercaya";
+const description =
+  "Kenali Amani Laundry Karpet, laundry karpet Sukabumi di bawah PT Badiuzzaman Cipta Amani. Melayani rumah, kantor, hotel, kos, dan masjid dengan antar jemput gratis.";
+const breadcrumbs = [
+  { name: "Beranda", url: "/" },
+  { name: "Tentang Kami", url: "/tentang-kami/" },
+];
+
+const values = [
+  {
+    Icon: Sparkles,
+    title: "Bersih sampai ke serat",
+    desc: "Setiap karpet dicuci dengan mesin dan deterjen yang sesuai bahannya, bukan disamaratakan.",
+  },
+  {
+    Icon: ShieldCheck,
+    title: "Aman untuk keluarga",
+    desc: "Deterjen yang kami pakai lembut untuk anak dan bayi, dan karpet dibilas sampai tidak ada sisa sabun.",
+  },
+  {
+    Icon: Truck,
+    title: "Antar jemput gratis",
+    desc: "Anda cukup chat lewat WhatsApp. Kurir kami menjemput dan mengantar kembali tanpa biaya di area Sukabumi.",
+  },
+  {
+    Icon: HeartHandshake,
+    title: "Jujur soal hasil",
+    desc: "Kalau ada noda yang tidak bisa hilang sepenuhnya, kami sampaikan sejak awal, bukan setelah karpet kembali.",
+  },
+];
+---
+
+<MainLayout
+  title={title}
+  description={description}
+  schema={[
+    {
+      "@type": "AboutPage",
+      "@id": `${SITE}/tentang-kami/#webpage`,
+      url: `${SITE}/tentang-kami/`,
+      name: title,
+      description,
+      inLanguage: "id-ID",
+      isPartOf: websiteRef,
+      about: businessRef,
+    },
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <Navbar currentPage="tentang" />
+  <main>
+    <PageHero
+      title="Laundry karpet Sukabumi yang mengurus karpet Anda dari jemput sampai antar"
+      eyebrow="Tentang Kami"
+      description={company.description}
+      breadcrumbs={breadcrumbs}
+    />
+
+    <section class="bg-white py-20 lg:py-28 px-6">
+      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="aspect-square rounded-3xl overflow-hidden bg-slate-200">
+            <img
+              src="https://images.unsplash.com/photo-1711563880414-c3be6fdedc2d?w=600&q=80&auto=format&fit=crop"
+              alt="Gulungan karpet yang sudah dicuci Amani Laundry Karpet dan siap diantar"
+              width="600"
+              height="600"
+              loading="lazy"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div class="aspect-square rounded-3xl overflow-hidden bg-slate-200 mt-10">
+            <img
+              src="https://images.unsplash.com/photo-1763479168456-779fb5cd361b?w=600&q=80&auto=format&fit=crop"
+              alt="Kurir antar jemput gratis membawa gulungan karpet"
+              width="600"
+              height="600"
+              loading="lazy"
+              class="w-full h-full object-cover"
+            />
+          </div>
+        </div>
+
+        <div>
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold text-amani-blue-dark tracking-tight mb-6"
+          >
+            Berawal dari satu kebutuhan sederhana: karpet bersih tanpa repot
+          </h2>
+          <div class="space-y-5 text-slate-600 text-lg leading-relaxed">
+            <p>
+              Mencuci karpet sendiri itu berat. Karpet basah sulit diangkat, butuh tempat
+              luas untuk menjemur, dan sering kali bagian dalamnya tidak kering sehingga
+              berbau apek. Karena itu kami membuka {company.name}: laundry karpet di
+              Sukabumi yang mengambil alih seluruh prosesnya.
+            </p>
+            <p>
+              Kami melayani rumah tangga, kantor, hotel, rumah kos, sampai masjid dan
+              musala di Kota maupun Kabupaten Sukabumi. Pelanggan cukup mengirim pesan
+              WhatsApp, lalu kurir kami datang menjemput. Antar jemputnya gratis, jadi
+              Anda tidak perlu menyewa kendaraan atau membawa karpet sendiri.
+            </p>
+            <p>
+              {company.name} adalah unit usaha dari{" "}
+              <a
+                href={PARENT_SITE}
+                target="_blank"
+                rel="noopener"
+                class="font-semibold text-amani-blue underline underline-offset-4 hover:text-amani-blue-light-700"
+              >
+                PT Badiuzzaman Cipta Amani
+              </a>
+              , perusahaan induk asal Sukabumi yang juga menaungi Amani Laundry, Warkop
+              Amani, dan Putra Amani Teknik. Semua unit dijalankan dengan standar tata
+              kelola yang sama.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-slate-50 py-20 lg:py-28 px-6">
+      <div class="max-w-7xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <p
+            class="inline-flex items-center gap-2 text-sm font-semibold text-amani-blue mb-4"
+          >
+            <span class="size-2 rounded-full bg-amani-yellow"></span> Nilai Kami
+          </p>
+          <h2
+            class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-amani-blue-dark tracking-tight"
+          >
+            Yang kami pegang di setiap karpet
+          </h2>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {
+            values.map(({ Icon, title, desc }) => (
+              <div class="bg-white rounded-3xl p-7 border border-slate-200">
+                <span class="size-12 rounded-2xl bg-amani-yellow text-amani-blue-dark flex items-center justify-center mb-5">
+                  <Icon class="size-6" />
+                </span>
+                <h3 class="font-bold text-lg text-amani-blue-dark mb-2">{title}</h3>
+                <p class="text-slate-600 leading-relaxed">{desc}</p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <StatsSection />
+    <ProcessSection />
+
+    <section class="bg-slate-50 py-20 px-6">
+      <div class="max-w-7xl mx-auto grid gap-6 md:grid-cols-2">
+        <a
+          href={company.mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex gap-5 bg-white rounded-3xl p-7 border border-slate-200 hover:border-amani-blue-200 transition-colors"
+        >
+          <span class="size-12 shrink-0 rounded-2xl bg-amani-blue text-white flex items-center justify-center">
+            <MapPin class="size-6" />
+          </span>
+          <span>
+            <span class="block font-bold text-lg text-amani-blue-dark mb-1">Alamat workshop</span>
+            <span class="block text-slate-600 leading-relaxed">{company.address}</span>
+          </span>
+        </a>
+        <div class="flex gap-5 bg-white rounded-3xl p-7 border border-slate-200">
+          <span class="size-12 shrink-0 rounded-2xl bg-amani-blue text-white flex items-center justify-center">
+            <Clock class="size-6" />
+          </span>
+          <span>
+            <span class="block font-bold text-lg text-amani-blue-dark mb-1">Jam operasional</span>
+            <span class="block text-slate-600 leading-relaxed">
+              {company.hours}. Penjemputan dijadwalkan lewat WhatsApp.
+            </span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</MainLayout>

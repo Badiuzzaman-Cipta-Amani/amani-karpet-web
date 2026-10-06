@@ -7,28 +7,35 @@ import AboutSection from "@/components/home/AboutSection.astro";
 import StatsSection from "@/components/home/StatsSection.astro";
 import TestimonialsSection from "@/components/home/TestimonialsSection.astro";
 import CTASection from "@/components/home/CTASection.astro";
+import FaqSection from "@/components/shared/FaqSection.astro";
 import Footer from "@/components/base/Footer.astro";
-import { Schema } from "astro-seo-schema";
-import {
-  organizationSchema,
-  businessSchema,
-  websiteSchema,
-} from "@/constants/jsonld";
-import { company } from "@/data/common.json";
+import { faqSchema, businessRef, websiteRef, SITE } from "@/constants/jsonld";
+import faq from "@/data/faq.json";
 
-const title = "Cuci karpet antar jemput Sukabumi";
+const title = "Laundry Karpet Sukabumi, Antar Jemput Gratis";
+const description =
+  "Laundry karpet Sukabumi dengan antar jemput gratis. Karpet rumah, kantor, hotel, hingga karpet masjid dicuci mesin khusus, bersih, wangi, dan kering sempurna. Pesan via WhatsApp.";
 ---
 
-<MainLayout title={title} description={company.description}>
-  <Fragment slot="header">
-    <Schema
-      item={{
-        "@context": "https://schema.org",
-        "@graph": [organizationSchema, businessSchema, websiteSchema],
-      }}
-    />
-  </Fragment>
-
+<MainLayout
+  title={title}
+  description={description}
+  ogImage="/images/hero.webp"
+  ogImageAlt="Petugas Amani Laundry Karpet memanggul gulungan karpet"
+  schema={[
+    {
+      "@type": "WebPage",
+      "@id": `${SITE}/#webpage`,
+      url: `${SITE}/`,
+      name: title,
+      description,
+      inLanguage: "id-ID",
+      isPartOf: websiteRef,
+      about: businessRef,
+    },
+    faqSchema(faq),
+  ]}
+>
   <Navbar currentPage="beranda" />
   <main>
     <HeroSection />
@@ -36,6 +43,10 @@ const title = "Cuci karpet antar jemput Sukabumi";
     <AboutSection />
     <StatsSection />
     <TestimonialsSection />
+    <FaqSection
+      items={faq}
+      title="Tanya jawab seputar laundry karpet Sukabumi"
+    />
     <CTASection />
   </main>
   <Footer />

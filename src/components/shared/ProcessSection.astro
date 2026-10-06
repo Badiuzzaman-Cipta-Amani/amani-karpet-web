@@ -1,0 +1,39 @@
+---
+import steps from "@/data/process.json";
+
+interface Props {
+  title?: string;
+}
+
+const { title = "Cara kerja laundry karpet antar jemput gratis" } = Astro.props;
+---
+
+<section class="bg-white py-20 lg:py-28 px-6">
+  <div class="max-w-7xl mx-auto">
+    <div class="max-w-2xl mb-12">
+      <p
+        class="inline-flex items-center gap-2 text-sm font-semibold text-amani-blue mb-4"
+      >
+        <span class="size-2 rounded-full bg-amani-yellow"></span> Alur Layanan
+      </p>
+      <h2
+        class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-amani-blue-dark tracking-tight"
+      >
+        {title}
+      </h2>
+    </div>
+    <ol class="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+      {
+        steps.map((step, i) => (
+          <li class="rounded-3xl bg-slate-50 p-6">
+            <span class="size-10 rounded-full bg-amani-yellow text-amani-blue-dark font-extrabold flex items-center justify-center mb-5">
+              {i + 1}
+            </span>
+            <h3 class="font-bold text-lg text-amani-blue-dark mb-2">{step.title}</h3>
+            <p class="text-slate-600 text-sm leading-relaxed">{step.desc}</p>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>

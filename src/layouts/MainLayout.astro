@@ -1,55 +1,102 @@
 ---
 import "@/styles/main.css";
+import type { Thing } from "schema-dts";
 import WhatsAppFloat from "@/components/base/WhatsAppFloat.vue";
 import { AstroSeo } from "@astrolib/seo";
+import { Schema } from "astro-seo-schema";
 import Analytics from "@vercel/analytics/astro";
 import { company } from "@/data/common.json";
+import {
+  organizationSchema,
+  businessSchema,
+  websiteSchema,
+} from "@/constants/jsonld";
 
 type Props = {
   title: string;
   description: string;
   canonicalUrl?: string;
   ogImage?: string;
+  ogImageAlt?: string;
+  /** Set for blog posts so Open Graph carries the article metadata. */
+  article?: {
+    publishedTime: string;
+    modifiedTime?: string;
+    tags?: string[];
+  };
+  /** Page-specific JSON-LD nodes, merged into the site-wide graph. */
+  schema?: Exclude<Thing, string>[];
 };
 
 const {
   title,
   description,
-  canonicalUrl = Astro.site?.href,
+  canonicalUrl = new URL(Astro.url.pathname, Astro.site).href,
   ogImage = "/logo.png",
+  ogImageAlt = company.name,
+  article,
+  schema = [],
 } = Astro.props;
 
 const fullTitle = `${title} | ${company.name}`;
 const ogImageUrl = new URL(ogImage, Astro.site).href;
+const googleVerification = import.meta.env.PUBLIC_GOOGLE_SITE_VERIFICATION;
+const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
 ---
 
 <!doctype html>
 <html lang="id">
   <head>
     <meta charset="UTF-8" />
+    <!-- Brand blue for the mobile browser bar. Listed per scheme because some
+         browsers ignore a single theme-color while the device is in dark mode. -->
     <meta name="theme-color" content="#1e3a8a" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#1e3a8a" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1e3a8a" />
+    <meta name="msapplication-TileColor" content="#1e3a8a" />
+    <meta name="apple-mobile-web-app-title" content="Amani Karpet" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <AstroSeo
       title={fullTitle}
       description={description}
       canonical={canonicalUrl}
       openGraph={{
-        type: "website",
+        type: article ? "article" : "website",
         title: fullTitle,
         description,
         url: canonicalUrl,
+        locale: "id_ID",
+        site_name: company.name,
         images: [
           {
             url: ogImageUrl,
-            width: 1200,
-            height: 823,
-            alt: company.name,
-            type: "image/png",
+            alt: ogImageAlt,
           },
         ],
+        article: article && {
+          ...article,
+          section: "Tips Perawatan Karpet",
+          authors: [new URL("/tentang-kami/", Astro.site).href],
+        },
       }}
       twitter={{
         cardType: "summary_large_image",
+      }}
+      additionalMetaTags={[
+        { name: "geo.region", content: "ID-JB" },
+        { name: "geo.placename", content: "Sukabumi" },
+        ...(googleVerification
+          ? [{ name: "google-site-verification", content: googleVerification }]
+          : []),
+        ...(bingVerification
+          ? [{ name: "msvalidate.01", content: bingVerification }]
+          : []),
+      ]}
+    />
+    <Schema
+      item={{
+        "@context": "https://schema.org",
+        "@graph": [organizationSchema, businessSchema, websiteSchema, ...schema],
       }}
     />
 
@@ -59,6 +106,7 @@ const ogImageUrl = new URL(ogImage, Astro.site).href;
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

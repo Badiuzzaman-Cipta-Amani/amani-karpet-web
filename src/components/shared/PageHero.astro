@@ -1,0 +1,111 @@
+---
+import { ChevronRight } from "@lucide/astro";
+
+interface Props {
+  title: string;
+  eyebrow?: string;
+  description?: string;
+  /** Trail from Beranda down to this page; the last item is the current page. */
+  breadcrumbs: { name: string; url: string }[];
+  /** Photo behind the hero; a blue overlay keeps the text readable. */
+  image?: { src: string; alt: string };
+}
+
+const { title, eyebrow, description, breadcrumbs, image } = Astro.props;
+---
+
+<section class="page-hero relative overflow-hidden text-white">
+  {
+    image ? (
+      <>
+        <img
+          src={image.src}
+          alt={image.alt}
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+          decoding="async"
+          class="absolute inset-0 size-full object-cover"
+        />
+        <div class="page-hero-overlay absolute inset-0" aria-hidden="true" />
+      </>
+    ) : (
+      <div class="page-hero-dots absolute inset-0" aria-hidden="true" />
+    )
+  }
+  <div class="relative max-w-7xl mx-auto px-6 pt-32 pb-16 lg:pt-40 lg:pb-20">
+    <nav aria-label="Breadcrumb" class="mb-8">
+      <ol class="flex flex-wrap items-center gap-1.5 text-sm text-white/70">
+        {
+          breadcrumbs.map((b, i) => {
+            const last = i === breadcrumbs.length - 1;
+            return (
+              <li class="flex items-center gap-1.5">
+                {last ? (
+                  <span aria-current="page" class="text-white font-medium line-clamp-1">
+                    {b.name}
+                  </span>
+                ) : (
+                  <>
+                    <a href={b.url} class="hover:text-white transition-colors">
+                      {b.name}
+                    </a>
+                    <ChevronRight class="size-4 shrink-0" aria-hidden="true" />
+                  </>
+                )}
+              </li>
+            );
+          })
+        }
+      </ol>
+    </nav>
+    <div class="max-w-3xl">
+      {
+        eyebrow && (
+          <p class="flex items-center gap-3 text-amani-yellow font-semibold mb-5">
+            <span class="h-0.5 w-8 bg-amani-yellow rounded-full" />
+            {eyebrow}
+          </p>
+        )
+      }
+      <h1
+        class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.08] tracking-tight mb-6"
+      >
+        {title}
+      </h1>
+      {
+        description && (
+          <p class="text-lg text-white/80 leading-relaxed">{description}</p>
+        )
+      }
+      <slot />
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Same backdrop as the home hero, so inner pages feel like one site. */
+  .page-hero {
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-amani-blue-light-400) 40%, var(--color-amani-blue)),
+      color-mix(in srgb, var(--color-amani-blue-light-600) 40%, var(--color-amani-blue))
+    );
+  }
+  /* Strongest on the left where the text sits, so the carpet still shows on the right. */
+  .page-hero-overlay {
+    background:
+      linear-gradient(
+        to right,
+        color-mix(in srgb, var(--color-amani-blue-dark) 92%, transparent) 0%,
+        color-mix(in srgb, var(--color-amani-blue) 78%, transparent) 55%,
+        color-mix(in srgb, var(--color-amani-blue) 45%, transparent) 100%
+      ),
+      linear-gradient(to bottom, rgba(6, 12, 31, 0.35), transparent 35%);
+  }
+  .page-hero-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.3) 1.5px, transparent 1.5px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(to bottom, black 20%, transparent 90%);
+  }
+</style>

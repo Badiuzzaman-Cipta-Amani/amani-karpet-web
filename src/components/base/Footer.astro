@@ -1,5 +1,6 @@
 ---
 import { links, company, whatsapp } from "@/data/common.json";
+import services from "@/data/services.json";
 import { whatsappUrl } from "@/utils/whatsapp";
 import { formatPhoneNumber } from "@/utils/number";
 import { Whatsapp } from "simple-icons-astro";
@@ -7,7 +8,7 @@ import { MapPin, Clock } from "@lucide/astro";
 ---
 
 <footer class="bg-amani-blue-dark text-white pt-16 pb-8 px-6">
-  <div class="max-w-7xl mx-auto grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1.2fr]">
+  <div class="max-w-7xl mx-auto grid gap-12 md:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_1fr_1.2fr]">
     <div>
       <div class="inline-block bg-white rounded-2xl p-3 mb-5">
         <img
@@ -32,6 +33,20 @@ import { MapPin, Clock } from "@lucide/astro";
             class="block text-white/70 text-sm mb-3 hover:text-white transition-colors"
           >
             {v.label}
+          </a>
+        ))
+      }
+    </nav>
+
+    <nav aria-label="Layanan laundry karpet">
+      <h4 class="text-base font-bold mb-5 text-amani-yellow">Layanan</h4>
+      {
+        services.map((s) => (
+          <a
+            href={`/layanan/${s.id}/`}
+            class="block text-white/70 text-sm mb-3 hover:text-white transition-colors"
+          >
+            Cuci {s.name}
           </a>
         ))
       }

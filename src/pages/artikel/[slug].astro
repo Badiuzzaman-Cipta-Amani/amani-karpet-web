@@ -1,0 +1,272 @@
+---
+import type { GetStaticPaths } from "astro";
+import { getCollection, render } from "astro:content";
+import MainLayout from "@/layouts/MainLayout.astro";
+import Navbar from "@/components/base/Navbar.astro";
+import Footer from "@/components/base/Footer.astro";
+import CTASection from "@/components/home/CTASection.astro";
+import services from "@/data/services.json";
+import { whatsappUrl } from "@/utils/whatsapp";
+import { articleImage, byNewest, formatDate, readingMinutes } from "@/utils/article";
+import { breadcrumbSchema, businessRef, serviceId, websiteRef, SITE } from "@/constants/jsonld";
+import { Whatsapp } from "simple-icons-astro";
+import { ArrowRight, ChevronRight, Truck } from "@lucide/astro";
+
+export const getStaticPaths = (async () => {
+  const articles = (await getCollection("artikel")).sort(byNewest);
+  return articles.map((article) => ({
+    params: { slug: article.id },
+    props: {
+      article,
+      related: articles.filter((a) => a.id !== article.id).slice(0, 3),
+    },
+  }));
+}) satisfies GetStaticPaths;
+
+const { article, related } = Astro.props;
+const { Content, headings } = await render(article);
+const { title, description, publishedAt, updatedAt, imageAlt, tags } = article.data;
+const service = services.find((s) => s.id === article.data.service);
+const url = `${SITE}/artikel/${article.id}/`;
+const image = articleImage(article);
+const toc = headings.filter((h) => h.depth === 2);
+const breadcrumbs = [
+  { name: "Beranda", url: "/" },
+  { name: "Artikel", url: "/artikel/" },
+  { name: title, url: `/artikel/${article.id}/` },
+];
+---
+
+<MainLayout
+  title={title}
+  description={description}
+  ogImage={image}
+  ogImageAlt={imageAlt}
+  article={{
+    publishedTime: publishedAt.toISOString(),
+    modifiedTime: (updatedAt ?? publishedAt).toISOString(),
+    tags,
+  }}
+  schema={[
+    {
+      "@type": "BlogPosting",
+      "@id": `${url}#article`,
+      mainEntityOfPage: url,
+      url,
+      headline: title,
+      description,
+      image,
+      datePublished: publishedAt.toISOString(),
+      dateModified: (updatedAt ?? publishedAt).toISOString(),
+      inLanguage: "id-ID",
+      keywords: tags,
+      wordCount: article.body?.split(/\s+/).filter(Boolean).length,
+      author: { "@type": "Organization", name: "Tim Amani Laundry Karpet", url: `${SITE}/tentang-kami/` },
+      publisher: businessRef,
+      isPartOf: [websiteRef, { "@id": `${SITE}/artikel/#blog` }],
+      ...(service && { about: { "@id": serviceId(service.id) } }),
+    },
+    breadcrumbSchema(breadcrumbs),
+  ]}
+>
+  <Navbar currentPage="artikel" />
+  <main>
+    <header class="article-hero relative overflow-hidden text-white">
+      <div class="relative max-w-3xl mx-auto px-6 pt-32 pb-14 lg:pt-40">
+        <nav aria-label="Breadcrumb" class="mb-8">
+          <ol class="flex flex-wrap items-center gap-1.5 text-sm text-white/70">
+            <li class="flex items-center gap-1.5">
+              <a href="/" class="hover:text-white">Beranda</a>
+              <ChevronRight class="size-4" aria-hidden="true" />
+            </li>
+            <li class="flex items-center gap-1.5">
+              <a href="/artikel/" class="hover:text-white">Artikel</a>
+              <ChevronRight class="size-4" aria-hidden="true" />
+            </li>
+            <li aria-current="page" class="text-white font-medium line-clamp-1">{title}</li>
+          </ol>
+        </nav>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.12] tracking-tight mb-6">
+          {title}
+        </h1>
+        <p class="text-white/75 text-sm">
+          Oleh Tim Amani Laundry Karpet · <time datetime={publishedAt.toISOString()}>{formatDate(publishedAt)}</time>
+          {" · "}{readingMinutes(article.body)} menit baca
+        </p>
+      </div>
+    </header>
+
+    <div class="max-w-4xl mx-auto px-6 -mt-2">
+      <div class="aspect-16/9 rounded-3xl overflow-hidden bg-slate-100 shadow-xl shadow-amani-blue-dark/10 translate-y-6">
+        <img
+          src={image}
+          alt={imageAlt}
+          width="1200"
+          height="675"
+          fetchpriority="high"
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </div>
+
+    <article class="max-w-3xl mx-auto px-6 pt-16 pb-20">
+      <p class="text-xl text-slate-600 leading-relaxed mb-10">{description}</p>
+
+      {
+        toc.length > 2 && (
+          <nav aria-label="Daftar isi" class="mb-12 rounded-3xl bg-slate-50 p-6 sm:p-8">
+            <p class="font-bold text-amani-blue-dark mb-4">Daftar isi</p>
+            <ol class="space-y-2 list-decimal list-inside marker:text-amani-blue-light">
+              {toc.map((h) => (
+                <li>
+                  <a href={`#${h.slug}`} class="text-slate-700 hover:text-amani-blue">
+                    {h.text}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        )
+      }
+
+      <div class="prose-artikel">
+        <Content />
+      </div>
+
+      <aside class="mt-14 rounded-3xl bg-amani-blue text-white p-8 sm:p-10">
+        <p class="flex items-center gap-2 text-amani-yellow font-semibold text-sm mb-3">
+          <Truck class="size-5" /> Laundry karpet antar jemput gratis
+        </p>
+        <p class="text-2xl font-extrabold tracking-tight mb-3">
+          {service ? `Butuh cuci ${service.name.toLowerCase()} di Sukabumi?` : "Karpet Anda perlu dicuci?"}
+        </p>
+        <p class="text-white/75 leading-relaxed mb-7">
+          Kirim foto dan ukuran karpet lewat WhatsApp. Kami jemput, cuci, keringkan sampai tuntas, lalu antar kembali tanpa ongkos kirim.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a
+            href={whatsappUrl()}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 bg-amani-yellow text-amani-blue-dark px-7 py-3.5 rounded-full font-bold hover:bg-amani-yellow-300 transition-colors"
+          >
+            <Whatsapp class="size-5" /> Pesan via WhatsApp
+          </a>
+          {
+            service && (
+              <a
+                href={`/layanan/${service.id}/`}
+                class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-full font-semibold border border-white/25 hover:bg-white/10 transition-colors"
+              >
+                Lihat layanan cuci {service.name.toLowerCase()}
+              </a>
+            )
+          }
+        </div>
+      </aside>
+    </article>
+
+    <section class="bg-slate-50 py-20 px-6">
+      <div class="max-w-7xl mx-auto">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-amani-blue-dark tracking-tight mb-8">
+          Artikel lainnya
+        </h2>
+        <div class="grid gap-8 md:grid-cols-3">
+          {
+            related.map((a) => (
+              <article class="group relative">
+                <div class="aspect-16/10 rounded-2xl overflow-hidden bg-slate-200 mb-4">
+                  <img
+                    src={articleImage(a, 600)}
+                    alt={a.data.imageAlt}
+                    width="600"
+                    height="375"
+                    loading="lazy"
+                    class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <h3 class="font-bold text-lg text-amani-blue-dark leading-snug mb-2 group-hover:text-amani-blue-light-700 transition-colors">
+                  <a href={`/artikel/${a.id}/`} class="after:absolute after:inset-0">{a.data.title}</a>
+                </h3>
+                <span class="inline-flex items-center gap-1.5 text-sm font-bold text-amani-blue-light-700">
+                  Baca <ArrowRight class="size-4" />
+                </span>
+              </article>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <CTASection />
+  </main>
+  <Footer />
+</MainLayout>
+
+<style>
+  .article-hero {
+    background: linear-gradient(
+      to bottom,
+      color-mix(in srgb, var(--color-amani-blue-light-400) 40%, var(--color-amani-blue)),
+      color-mix(in srgb, var(--color-amani-blue-light-600) 40%, var(--color-amani-blue))
+    );
+  }
+
+  /* Markdown output has no classes, so the article body is styled here. */
+  .prose-artikel {
+    color: var(--color-slate-700, #334155);
+    font-size: 1.0625rem;
+    line-height: 1.8;
+  }
+  .prose-artikel :global(h2) {
+    color: var(--color-amani-blue-dark);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 2.75rem 0 1rem;
+    scroll-margin-top: 6rem;
+  }
+  .prose-artikel :global(h3) {
+    color: var(--color-amani-blue-dark);
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 2rem 0 0.75rem;
+    scroll-margin-top: 6rem;
+  }
+  .prose-artikel :global(p) {
+    margin: 0 0 1.25rem;
+  }
+  .prose-artikel :global(ul),
+  .prose-artikel :global(ol) {
+    margin: 0 0 1.5rem;
+    padding-left: 1.5rem;
+  }
+  .prose-artikel :global(ul) {
+    list-style: disc;
+  }
+  .prose-artikel :global(ol) {
+    list-style: decimal;
+  }
+  .prose-artikel :global(li) {
+    margin-bottom: 0.5rem;
+    padding-left: 0.25rem;
+  }
+  .prose-artikel :global(li::marker) {
+    color: var(--color-amani-blue-light);
+    font-weight: 700;
+  }
+  .prose-artikel :global(strong) {
+    color: var(--color-amani-blue-dark);
+    font-weight: 700;
+  }
+  .prose-artikel :global(a) {
+    color: var(--color-amani-blue-light-700);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .prose-artikel :global(a:hover) {
+    color: var(--color-amani-blue);
+  }
+</style>

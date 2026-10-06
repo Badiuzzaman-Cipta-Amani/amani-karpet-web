@@ -1,5 +1,4 @@
 ---
-import { company } from "@/data/common.json";
 import { whatsappUrl } from "@/utils/whatsapp";
 import { Whatsapp } from "simple-icons-astro";
 import { Truck, WashingMachine, Smile, Star } from "@lucide/astro";
@@ -12,26 +11,46 @@ const rotatingWords = ["Masjid", "Hotel", "Rumah", "Kantor"];
    pulled back by half its size with `translate`), at -135deg / -45deg / +45deg.
    Ring and cards only show from `lg` up; on phones the photo stands alone. */
 const highlights = [
-  { value: stats[0].value, label: "Karpet tercuci", Icon: WashingMachine, position: "left-[-3%] top-[9%]" },
-  { value: stats[1].value, label: "Pelanggan senang", Icon: Smile, position: "left-[59%] top-[9%]" },
-  { value: stats[3].value, label: "Rating pelanggan", Icon: Star, position: "left-[59%] top-[74%]" },
+  {
+    value: stats[0].value,
+    label: "Karpet tercuci",
+    Icon: WashingMachine,
+    position: "left-[-3%] top-[9%]",
+  },
+  {
+    value: stats[1].value,
+    label: "Pelanggan senang",
+    Icon: Smile,
+    position: "left-[59%] top-[9%]",
+  },
+  {
+    value: stats[3].value,
+    label: "Rating pelanggan",
+    Icon: Star,
+    position: "left-[59%] top-[74%]",
+  },
 ];
 ---
 
 <section class="hero relative overflow-hidden text-white">
   <div class="hero-dots absolute inset-0" aria-hidden="true"></div>
-
   <div
-    class="relative max-w-7xl mx-auto px-6 pt-32 pb-20 lg:pt-36 lg:pb-24 grid lg:grid-cols-[1fr_auto] gap-12 lg:gap-16 xl:gap-20 items-center lg:min-h-[46rem] xl:min-h-[50rem]"
+    class="relative max-w-7xl mx-auto px-6 pt-32 pb-20 lg:pt-36 lg:pb-24 grid lg:grid-cols-[1fr_auto] gap-12 lg:gap-16 xl:gap-20 items-center lg:min-h-184 xl:min-h-200"
   >
     <div class="max-w-xl">
-      <p class="flex items-center gap-3 text-amani-yellow font-semibold mb-6">
-        <span class="h-0.5 w-8 bg-amani-yellow rounded-full"></span>
-        {company.tagline}
-      </p>
       <h1
         class="text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase leading-[1.05] tracking-tight mb-6"
       >
+        {/* The eyebrow lives inside the h1 so the heading leads with the focus
+            keyword; it keeps the small yellow look of a separate label. */}
+        <span
+          class="flex items-center gap-3 text-amani-yellow text-base font-semibold normal-case tracking-normal leading-normal mb-6"
+        >
+          <span class="h-0.5 w-8 bg-amani-yellow rounded-full" aria-hidden="true"
+          ></span>
+          Laundry Karpet Sukabumi, Antar Jemput Gratis
+        </span>
+        <span class="sr-only">: </span>
         Untuk semua kebutuhan cuci karpet{" "}
         <span class="motion-safe:sr-only">Anda</span>{" "}
         <span class="hero-rotator motion-reduce:hidden" aria-hidden="true">
@@ -45,11 +64,11 @@ const highlights = [
         </span>
       </h1>
       <p class="text-lg text-white/80 leading-relaxed mb-9">
-        Karpet rumah, kantor, hingga karpet masjid. Kami jemput, cuci dengan
-        mesin khusus karpet, lalu antar kembali dalam kondisi bersih, wangi, dan
-        kering sempurna.
+        Amani Laundry karpet adalah layanan laundry karpet Sukabumi yang hadir dengan antar jemput gratis, dicuci dengan mesin-mesin khusus dengan hasil yang bersih, wangi, dan kering maksimal.
       </p>
-      <div class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-5">
+      <div
+        class="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-4 sm:gap-5"
+      >
         <a
           href={whatsappUrl()}
           target="_blank"
@@ -58,15 +77,11 @@ const highlights = [
         >
           <Whatsapp class="size-5" /> Pesan Sekarang
         </a>
-        <span class="inline-flex items-center justify-center sm:justify-start gap-2 text-white/80 text-sm">
-          <Truck class="size-5 text-amani-yellow" /> Gratis antar jemput area
-          Sukabumi
-        </span>
       </div>
     </div>
 
     <div
-      class="hero-figure relative mx-auto w-full max-w-md sm:max-w-lg lg:mx-0 lg:w-[30rem] xl:w-[36rem] lg:max-w-none lg:justify-self-end self-end -mb-20 lg:-mb-24"
+      class="hero-figure relative mx-auto w-full max-w-md sm:max-w-lg lg:mx-0 lg:w-120 xl:w-xl lg:max-w-none lg:justify-self-end self-end -mb-20 lg:-mb-24"
     >
       <div
         class="hero-ring hero-reveal hidden lg:block absolute left-[-16%] top-[-4%] w-[88%] aspect-square rounded-full border-2 border-dashed border-white/45"
@@ -94,7 +109,9 @@ const highlights = [
               <Icon class="size-4.5 sm:size-5" />
             </span>
             <div>
-              <p class="font-extrabold text-base sm:text-lg leading-none">{value}</p>
+              <p class="font-extrabold text-base sm:text-lg leading-none">
+                {value}
+              </p>
               <p class="text-[11px] sm:text-xs text-slate-600 mt-1">{label}</p>
             </div>
           </div>
@@ -109,8 +126,16 @@ const highlights = [
   .hero {
     background: linear-gradient(
       to bottom,
-      color-mix(in srgb, var(--color-amani-blue-light-400) 40%, var(--color-amani-blue)),
-      color-mix(in srgb, var(--color-amani-blue-light-600) 40%, var(--color-amani-blue))
+      color-mix(
+        in srgb,
+        var(--color-amani-blue-light-400) 40%,
+        var(--color-amani-blue)
+      ),
+      color-mix(
+        in srgb,
+        var(--color-amani-blue-light-600) 40%,
+        var(--color-amani-blue)
+      )
     );
   }
   .hero-dots {
