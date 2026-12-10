@@ -1,5 +1,5 @@
 ---
-import { links, company } from "@/data/common.json";
+import { links as allLinks, company } from "@/data/common.json";
 import services from "@/data/services.json";
 import { whatsappUrl } from "@/utils/whatsapp";
 import { Menu, X, ChevronDown } from "@lucide/astro";
@@ -10,6 +10,9 @@ interface Props {
 
 const { currentPage } = Astro.props;
 const waUrl = whatsappUrl();
+
+// The footer still lists Testimoni; the navbar leaves it out.
+const links = allLinks.filter((l) => l.key !== "testimoni");
 
 /** Only "Layanan" opens a submenu: every service page plus the full list. */
 const submenu: Record<string, { label: string; hint: string; url: string }[]> = {
@@ -22,9 +25,8 @@ const submenu: Record<string, { label: string; hint: string; url: string }[]> = 
 ---
 
 <header class="fixed top-0 left-0 right-0 z-60">
-  <!-- Translucent so the page shows through, blurred so the links stay legible. -->
   <nav
-    class="bg-white/70 backdrop-blur-xl backdrop-saturate-150 border-b border-white/40 shadow-[0_1px_12px_rgba(15,31,74,0.06)]"
+    class="bg-white border-b border-slate-200/70 shadow-[0_1px_12px_rgba(15,31,74,0.06)]"
     aria-label="Navigasi utama"
   >
     <div
@@ -71,9 +73,7 @@ const submenu: Record<string, { label: string; hint: string; url: string }[]> = 
                   <ChevronDown class="size-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
                 </a>
                 <div class="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0 transition absolute left-1/2 top-full -translate-x-1/2 w-80 pt-2">
-                  {/* No backdrop blur here: the nav's own backdrop-filter would
-                      stop a nested one from seeing the page underneath. */}
-                  <ul class="bg-white/95 rounded-2xl shadow-xl shadow-amani-blue-dark/10 border border-slate-200/70 p-2">
+                  <ul class="bg-white rounded-2xl shadow-xl shadow-amani-blue-dark/10 border border-slate-200/70 p-2">
                     {children.map((c) => (
                       <li>
                         <a
@@ -129,7 +129,7 @@ const submenu: Record<string, { label: string; hint: string; url: string }[]> = 
 
   <div
     id="mobileMenu"
-    class="hidden lg:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white/85 backdrop-blur-xl backdrop-saturate-150 border-b border-slate-200/70 px-6 py-4 shadow-lg"
+    class="hidden lg:hidden max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white border-b border-slate-200/70 px-6 py-4 shadow-lg"
   >
     {
       links.map((v) => (

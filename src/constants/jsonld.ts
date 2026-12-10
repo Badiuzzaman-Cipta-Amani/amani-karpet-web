@@ -82,7 +82,14 @@ export const businessSchema: DryCleaningOrLaundry = {
     opens: "08:00",
     closes: "20:00",
   },
-  knowsAbout: ["Laundry karpet", "Cuci karpet", "Cuci karpet masjid", "Antar jemput laundry"],
+  knowsAbout: [
+    "Laundry karpet",
+    "Cuci karpet",
+    "Cuci karpet masjid",
+    "Antar jemput laundry",
+    "Cuci sofa home service",
+    "Cuci kasur home service",
+  ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Layanan laundry karpet",
@@ -116,7 +123,7 @@ export function serviceSchema(service: (typeof services)[number]): Service {
     areaServed: { "@type": "City", name: "Sukabumi" },
     offers: {
       "@type": "Offer",
-      description: "Gratis antar jemput untuk area Sukabumi",
+      description: service.offer ?? "Gratis antar jemput untuk area Sukabumi",
       priceCurrency: "IDR",
       availability: "https://schema.org/InStock",
     },

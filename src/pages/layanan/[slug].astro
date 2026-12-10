@@ -64,7 +64,7 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
   <Navbar currentPage="layanan" />
   <main>
     <PageHero
-      title={`Cuci ${service.name} Sukabumi`}
+      title={service.heroTitle ?? `Cuci ${service.name} Sukabumi`}
       eyebrow={service.type}
       description={service.desc}
       breadcrumbs={breadcrumbs}
@@ -73,6 +73,18 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
         alt: service.alt,
       }}
     >
+      {
+        service.items && (
+          <div class="flex flex-wrap items-center gap-2.5 mt-7">
+            <span class="text-sm font-semibold text-white/75">Berlaku untuk:</span>
+            {service.items.map((item) => (
+              <span class="rounded-full bg-white/10 border border-white/25 px-4 py-1.5 text-sm font-bold text-white">
+                {item}
+              </span>
+            ))}
+          </div>
+        )
+      }
       <div class="flex flex-col sm:flex-row gap-4 mt-9">
         <a
           href={waUrl}
@@ -83,7 +95,8 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
           <Whatsapp class="size-5" /> Pesan via WhatsApp
         </a>
         <span class="inline-flex items-center gap-2 text-white/85 text-sm">
-          <Truck class="size-5 text-amani-yellow" /> Gratis antar jemput area Sukabumi
+          <Truck class="size-5 text-amani-yellow" />
+          {service.badge ?? "Gratis antar jemput area Sukabumi"}
         </span>
       </div>
     </PageHero>
@@ -94,7 +107,8 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
           <h2
             class="text-3xl sm:text-4xl font-extrabold text-amani-blue-dark tracking-tight mb-6"
           >
-            Kenapa {service.name.toLowerCase()} perlu dicuci secara khusus
+            {service.introTitle ??
+              `Kenapa ${service.name.toLowerCase()} perlu dicuci secara khusus`}
           </h2>
           <p class="text-slate-600 text-lg leading-relaxed mb-10">{service.intro}</p>
 
@@ -145,7 +159,13 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
       </div>
     </section>
 
-    <ProcessSection title={`Alur cuci ${service.name.toLowerCase()} dengan antar jemput gratis`} />
+    {
+      service.showProcess !== false && (
+        <ProcessSection
+          title={`Alur cuci ${service.name.toLowerCase()} dengan antar jemput gratis`}
+        />
+      )
+    }
 
     <FaqSection
       items={service.faq}

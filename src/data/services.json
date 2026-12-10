@@ -131,5 +131,47 @@
         "a": "Tersedia. Pemilik kos, hotel, dan kantor bisa menjadwalkan pencucian rutin. Hubungi kami lewat WhatsApp untuk membicarakan jadwal dan jumlah karpetnya."
       }
     ]
+  },
+  {
+    "id": "home-service",
+    "type": "Dicuci di Lokasi Anda",
+    "name": "Sofa & Kasur Home Service",
+    "heroTitle": "Layanan Home Service Sukabumi",
+    "desc": "Tim kami datang dan mencuci sofa dan kasur langsung di rumah, kos, kantor, atau hotel Anda. Tidak perlu repot mengangkut barang besar keluar ruangan.",
+    "image": "https://images.unsplash.com/photo-1590251024078-8a6d9f90b02d",
+    "alt": "Sofa kain hijau tua dengan dua bantal bergaris di dekat dinding",
+    "title": "Layanan Home Service Sukabumi",
+    "metaDescription": "Jasa home service cuci sofa dan kasur di Sukabumi. Tim Amani datang ke rumah, kos, kantor, atau hotel Anda dan mencucinya langsung di tempat. Pesan via WhatsApp.",
+    "introTitle": "Sofa dan kasur dicuci langsung di tempat",
+    "intro": "Layanan home service berlaku untuk sofa dan kasur. Keduanya terlalu besar dan berat untuk dibawa ke tempat cuci, padahal dipakai setiap hari sehingga mudah menyimpan debu, keringat, dan noda. Tim kami datang membawa peralatan sendiri, mencucinya di lokasi, lalu menyedot sisa airnya agar bisa cepat dipakai kembali.",
+    "suitableFor": [
+      "Sofa kain yang kotor, bernoda, atau berbau apek",
+      "Kasur spring bed yang berdebu atau terkena noda",
+      "Kamar kos, hotel, dan penginapan yang perlu dibersihkan rutin",
+      "Ruang tamu dan kantor yang harus tetap dipakai"
+    ],
+    "highlights": [
+      "Tim dan peralatan datang ke lokasi Anda",
+      "Sofa dan kasur tidak perlu dibawa keluar",
+      "Sisa air disedot mesin agar lebih cepat kering",
+      "Area kerja dirapikan kembali setelah selesai"
+    ],
+    "badge": "Tim kami datang ke lokasi Anda di Sukabumi",
+    "offer": "Tim datang ke lokasi untuk area Sukabumi",
+    "faq": [
+      {
+        "q": "Barang apa saja yang bisa dicuci dengan home service?",
+        "a": "Home service berlaku untuk sofa dan kasur. Anda bisa memesan salah satu atau keduanya sekaligus dalam satu kunjungan. Sebutkan jenis, ukuran, dan jumlah barangnya saat memesan agar tim membawa peralatan yang sesuai."
+      },
+      {
+        "q": "Apakah karpet bisa dicuci dengan home service?",
+        "a": "Untuk karpet, kami menggunakan layanan antar jemput gratis di area Sukabumi. Karpet dijemput, dicuci dan dikeringkan sampai tuntas di tempat kami, lalu diantar kembali ke lokasi Anda."
+      }
+    ],
+    "items": [
+      "Sofa",
+      "Kasur"
+    ],
+    "showProcess": false
   }
 ]

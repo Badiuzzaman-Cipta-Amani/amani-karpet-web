@@ -1,11 +1,16 @@
 ---
-import steps from "@/data/process.json";
+import defaultSteps from "@/data/process.json";
 
 interface Props {
   title?: string;
+  /** Defaults to the pickup-and-delivery flow shared by most services. */
+  steps?: { title: string; desc: string }[];
 }
 
-const { title = "Cara kerja laundry karpet antar jemput gratis" } = Astro.props;
+const {
+  title = "Cara kerja laundry karpet antar jemput gratis",
+  steps = defaultSteps,
+} = Astro.props;
 ---
 
 <section class="bg-white py-20 lg:py-28 px-6">
