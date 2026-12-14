@@ -1,7 +1,8 @@
 ---
-title: "Cara Mencuci Karpet di Rumah dengan Benar, Langkah demi Langkah"
-description: "Panduan mencuci karpet sendiri: uji luntur warna, pilih deterjen, bilas sampai bersih, dan keringkan dalam 24 sampai 48 jam supaya tidak tumbuh jamur. Plus tanda karpet perlu dicuci profesional."
+title: "Cara Mencuci Karpet di Rumah agar Tidak Bau Apek"
+description: "Cara mencuci karpet sendiri: uji luntur warna, bilas sampai tak berbusa, dan keringkan dalam 48 jam agar tidak bau apek. Plus kapan sebaiknya ke laundry."
 publishedAt: 2026-09-01
+updatedAt: 2026-12-14
 image: "https://images.unsplash.com/photo-1763639204536-7663f0f1487b"
 imageAlt: "Karpet putih bermotif biru yang dilipat di atas lantai kayu"
 tags: ["cara mencuci karpet", "perawatan karpet"]
@@ -23,7 +24,7 @@ Berikut langkah-langkahnya, dari persiapan sampai pengeringan.
 
 ## Langkah 1: Cek label dan bahan karpet
 
-Lihat label perawatan di bagian belakang karpet. Karpet wol, sutra, karpet ikat tangan, dan karpet dari serat alam seperti rami atau sisal sebaiknya tidak dicuci basah di rumah. Penjelasan tiap bahan ada di artikel [kategori bahan karpet](/artikel/bahan-karpet-dan-cara-merawatnya/).
+Lihat label perawatan di bagian belakang karpet. Karpet wol, sutra, karpet ikat tangan, dan karpet dari serat alam seperti rami atau sisal sebaiknya tidak dicuci basah di rumah. Kalau labelnya sudah hilang dan Anda ragu bahannya, perlakukan karpet itu seperti karpet wol: jangan dicuci basah di rumah.
 
 ## Langkah 2: Sedot debu dari kedua sisi
 
@@ -55,7 +56,7 @@ Tekan karpet dengan handuk kering, atau gulung karpet bersama handuk lalu injak 
 
 Badan Perlindungan Lingkungan Amerika Serikat (EPA) menyarankan bahan yang basah dikeringkan dalam 24 sampai 48 jam untuk mencegah pertumbuhan jamur. Patokan ini juga berlaku untuk karpet.
 
-Bentangkan karpet di tempat yang terkena aliran udara, idealnya dengan kedua sisi terbuka. Jika dijemur di bawah matahari, balik karpet secara berkala dan jemur karpet berwarna di tempat teduh agar tidak pudar. Kipas angin membantu jika cuaca mendung.
+Bentangkan karpet di tempat yang terkena aliran udara, idealnya dengan kedua sisi terbuka. Jika dijemur di bawah matahari, balik karpet secara berkala dan jemur karpet berwarna di tempat teduh agar tidak pudar. Kipas angin membantu jika cuaca mendung. Saat musim hujan, jemur saja sering tidak cukup untuk mengejar batas 48 jam itu, terutama untuk karpet tebal. Kalau hujan turun berhari-hari, baca juga panduan kami untuk [karpet yang basah kena hujan atau banjir](/artikel/karpet-kena-banjir-atau-basah-kena-hujan/).
 
 Cara mengecek kering: tekan bagian tengah karpet dan bagian dasar bulunya dengan tangan. Jika masih terasa dingin atau lembap, karpet belum kering.
 

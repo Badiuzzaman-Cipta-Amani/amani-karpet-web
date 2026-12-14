@@ -1,12 +1,13 @@
 ---
-import { company } from "@/data/common.json";
+import stats from "@/data/stats.json";
 import { Check } from "@lucide/astro";
+import AboutPhotos from "@/components/shared/AboutPhotos.astro";
 
 const points = [
   "Mesin cuci khusus karpet",
   "Deterjen aman untuk anak & bayi",
   "Pengeringan sampai tuntas",
-  "Gratis antar jemput Sukabumi",
+  "Gratis antar jemput 3 km pertama",
 ];
 ---
 
@@ -14,41 +15,7 @@ const points = [
   <div
     class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 lg:gap-20 items-center"
   >
-    <div class="grid grid-cols-2 gap-4 max-w-lg mx-auto lg:mx-0 w-full">
-      <div
-        class="col-span-2 bg-amani-blue rounded-3xl p-8 sm:p-10 flex items-center justify-center min-h-56"
-      >
-        <div class="bg-white rounded-2xl px-6 py-4">
-          <img
-            src="/logo.png"
-            alt={`Logo ${company.name}`}
-            width="1200"
-            height="823"
-            class="h-28 w-auto"
-          />
-        </div>
-      </div>
-      <div class="aspect-square rounded-3xl overflow-hidden bg-slate-200">
-        <img
-          src="https://images.unsplash.com/photo-1711563880414-c3be6fdedc2d?w=600&q=80&auto=format&fit=crop"
-          alt="Gulungan karpet yang sudah dicuci dan siap diantar"
-          width="600"
-          height="600"
-          loading="lazy"
-          class="w-full h-full object-cover"
-        />
-      </div>
-      <div class="aspect-square rounded-3xl overflow-hidden bg-slate-200 -mt-8">
-        <img
-          src="https://images.unsplash.com/photo-1763479168456-779fb5cd361b?w=600&q=80&auto=format&fit=crop"
-          alt="Kurir membawa gulungan karpet di pundaknya"
-          width="600"
-          height="600"
-          loading="lazy"
-          class="w-full h-full object-cover"
-        />
-      </div>
-    </div>
+    <AboutPhotos class="max-w-xl mx-auto lg:mx-0" />
 
     <div>
       <p
@@ -59,15 +26,15 @@ const points = [
       <h2
         class="text-4xl sm:text-5xl font-extrabold uppercase leading-[1.05] tracking-tight mb-6"
       >
-        <span class="text-amani-blue">Pencucian karpet</span><br />
-        <span class="text-amani-blue">ditangani secara</span><br />
-        <span class="text-amani-blue-light">profesional</span>
+        <span class="text-amani-blue">Dicuci mesin,</span><br />
+        <span class="text-amani-blue">dikeringkan sampai</span><br />
+        <span class="text-amani-blue-light">ke dasar serat</span>
       </h2>
       <p class="text-slate-600 text-lg leading-relaxed mb-8">
-        {company.name} telah melayani cuci karpet dari rumah, kantor, kos, masjid,
-        hotel, di seluruh daerah Sukabumi. Berbagai macam karpet dari berbagai bahan
-        sudah melewati proses cuci kami, dari karpet tipis ruang tamu sampai karpet
-        masjid puluhan meter, semuanya kembali bersih, wangi, dan kering sempurna.
+        {stats[0].value} karpet sudah kami cuci untuk rumah, kos, kantor, hotel, dan
+        masjid di Sukabumi, dari karpet tipis ruang tamu sampai karpet sajadah roll
+        yang panjangnya puluhan meter. Setiap karpet kami periksa bahan dan nodanya
+        lebih dulu, lalu dicuci dan dikeringkan dengan cara yang sesuai.
       </p>
       <ul class="grid sm:grid-cols-2 gap-3">
         {

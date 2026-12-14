@@ -2,7 +2,8 @@
 import services from "@/data/services.json";
 import { whatsappUrl } from "@/utils/whatsapp";
 import { Whatsapp } from "simple-icons-astro";
-import { ArrowRight, MapPin } from "@lucide/astro";
+import { ArrowRight } from "@lucide/astro";
+import { amaniPhotos } from "@/constants/photos";
 
 // Copy comes from the service entry so this callout never drifts from its page.
 const service = services.find((s) => s.id === "home-service");
@@ -15,7 +16,7 @@ const waUrl = whatsappUrl(
 
 <section id="home-service" class="bg-white pb-20 lg:pb-28 px-6">
   <div
-    class="max-w-7xl mx-auto grid lg:grid-cols-[1.05fr_1fr] rounded-[2rem] overflow-hidden bg-amani-blue-dark text-white"
+    class="max-w-7xl mx-auto grid lg:grid-cols-[1.45fr_1fr] rounded-[2rem] overflow-hidden bg-amani-blue-dark text-white"
   >
     <div class="p-8 sm:p-12 lg:p-16 flex flex-col justify-center">
       <p
@@ -49,22 +50,16 @@ const waUrl = whatsappUrl(
       </div>
     </div>
 
-    <div class="relative min-h-72 sm:min-h-96 bg-amani-blue order-first lg:order-none">
+    <div class="relative aspect-[4/5] sm:aspect-square lg:aspect-auto bg-amani-blue order-first lg:order-none">
       <img
-        src={`${service.image}?w=1200&q=80&auto=format&fit=crop`}
-        alt={service.alt}
-        width="1200"
-        height="1200"
+        src={amaniPhotos.homeService.src}
+        alt={amaniPhotos.homeService.alt}
+        width={amaniPhotos.homeService.width}
+        height={amaniPhotos.homeService.height}
         loading="lazy"
         decoding="async"
-        class="absolute inset-0 size-full object-cover"
+        class="absolute inset-0 size-full object-cover object-[40%_center]"
       />
-      <p
-        class="absolute left-5 bottom-5 sm:left-8 sm:bottom-8 inline-flex items-center gap-2 rounded-full bg-white/95 px-4 py-2.5 text-sm font-bold text-amani-blue-dark shadow-lg"
-      >
-        <MapPin class="size-4 text-amani-blue-light-700" />
-        {service.badge}
-      </p>
     </div>
   </div>
 </section>

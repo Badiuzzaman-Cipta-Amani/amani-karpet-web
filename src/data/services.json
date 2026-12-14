@@ -6,8 +6,8 @@
     "desc": "Karpet permadani, karpet bulu pendek, dan karpet ruang tamu. Dicuci lembut agar warna dan motif tetap terjaga.",
     "image": "https://images.unsplash.com/photo-1693147119746-381a5c1917fe",
     "alt": "Karpet tipis bermotif merah yang terhampar di lantai",
-    "title": "Cuci Karpet Tipis di Sukabumi, Antar Jemput Gratis",
-    "metaDescription": "Laundry karpet tipis di Sukabumi: permadani, karpet bulu pendek, dan karpet ruang tamu dicuci lembut dengan mesin khusus. Gratis antar jemput, pesan via WhatsApp.",
+    "title": "Cuci Karpet Tipis di Sukabumi, Gratis Antar Jemput 3 KM",
+    "metaDescription": "Laundry karpet tipis di Sukabumi: permadani, karpet bulu pendek, dan karpet ruang tamu dicuci lembut dengan mesin khusus. Gratis antar jemput 3 km pertama, pesan via WhatsApp.",
     "intro": "Karpet tipis adalah karpet yang paling sering dipakai sehari-hari, jadi paling cepat menyimpan debu, remah makanan, dan bau. Kami mencucinya dengan tekanan dan deterjen yang disesuaikan agar kotoran terangkat tanpa membuat warna pudar atau motif luntur.",
     "suitableFor": [
       "Karpet permadani dan karpet motif",
@@ -41,7 +41,7 @@
     "image": "https://images.unsplash.com/photo-1647553403035-abd0637ef238",
     "alt": "Serat karpet bulu tebal berwarna biru dilihat dari dekat",
     "title": "Cuci Karpet Tebal & Shaggy di Sukabumi",
-    "metaDescription": "Laundry karpet tebal dan shaggy di Sukabumi. Dicuci sampai ke serat terdalam dan dikeringkan tuntas agar tidak bau apek. Antar jemput gratis.",
+    "metaDescription": "Laundry karpet tebal dan shaggy di Sukabumi. Dicuci sampai ke serat terdalam dan dikeringkan tuntas agar tidak bau apek. Antar jemput gratis 3 km pertama.",
     "intro": "Karpet bulu tebal menahan debu, tungau, dan sisa air jauh lebih banyak daripada karpet tipis. Kalau dicuci di rumah, bagian dalamnya sering tidak benar-benar kering dan akhirnya berbau apek. Kami membilasnya sampai ke dasar serat lalu mengeringkannya sampai tuntas.",
     "suitableFor": [
       "Karpet shaggy dan karpet bulu panjang",
@@ -58,7 +58,7 @@
     "faq": [
       {
         "q": "Kenapa karpet tebal sering bau apek setelah dicuci sendiri?",
-        "a": "Bagian bawah serat karpet tebal menyimpan banyak air. Jika tidak kering sempurna, jamur dan bakteri tumbuh dan menimbulkan bau apek. Karena itu kami tidak mengantar karpet sebelum benar-benar kering."
+        "a": "Bagian bawah serat karpet tebal menyimpan banyak air. Jika bagian itu tidak kering, jamur dan bakteri tumbuh dan menimbulkan bau apek. Karena itu kami tidak mengantar karpet sebelum benar-benar kering."
       },
       {
         "q": "Apakah aman untuk karpet yang dipakai bayi?",
@@ -107,7 +107,7 @@
     "image": "https://images.unsplash.com/photo-1711563880414-c3be6fdedc2d",
     "alt": "Gulungan karpet kantor yang sudah dicuci dan siap diantar",
     "title": "Cuci Karpet Kantor, Hotel & Kos di Sukabumi",
-    "metaDescription": "Laundry karpet kantor, hotel, dan kos di Sukabumi. Karpet roll, karpet lobi, dan karpet kamar dicuci dengan jadwal rutin. Gratis antar jemput.",
+    "metaDescription": "Laundry karpet kantor, hotel, dan kos di Sukabumi. Karpet roll, karpet lobi, dan karpet kamar dicuci dengan jadwal rutin. Gratis antar jemput 3 km pertama.",
     "intro": "Karpet di kantor, hotel, dan rumah kos dilewati banyak orang setiap hari. Noda kopi, debu sepatu, dan bau ruangan ber-AC membuat karpet cepat kusam. Kami menangani karpet dalam jumlah banyak dan bisa menjadwalkan pencucian rutin agar ruangan tetap bersih dan tamu tetap nyaman.",
     "suitableFor": [
       "Karpet roll ruang kantor dan ruang rapat",
@@ -136,6 +136,7 @@
     "id": "home-service",
     "type": "Dicuci di Lokasi Anda",
     "name": "Sofa & Kasur Home Service",
+    "navLabel": "Home Service",
     "heroTitle": "Layanan Home Service Sukabumi",
     "desc": "Tim kami datang dan mencuci sofa dan kasur langsung di rumah, kos, kantor, atau hotel Anda. Tidak perlu repot mengangkut barang besar keluar ruangan.",
     "image": "https://images.unsplash.com/photo-1590251024078-8a6d9f90b02d",
@@ -165,7 +166,7 @@
       },
       {
         "q": "Apakah karpet bisa dicuci dengan home service?",
-        "a": "Untuk karpet, kami menggunakan layanan antar jemput gratis di area Sukabumi. Karpet dijemput, dicuci dan dikeringkan sampai tuntas di tempat kami, lalu diantar kembali ke lokasi Anda."
+        "a": "Untuk karpet, kami menggunakan layanan antar jemput, gratis untuk 3 km pertama. Karpet dijemput, dicuci dan dikeringkan sampai tuntas di tempat kami, lalu diantar kembali ke lokasi Anda."
       }
     ],
     "items": [

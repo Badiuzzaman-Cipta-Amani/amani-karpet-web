@@ -27,7 +27,7 @@ import { MapPin, Clock } from "@lucide/astro";
     <nav aria-label="Menu footer">
       <h4 class="text-base font-bold mb-5 text-amani-yellow">Menu</h4>
       {
-        links.map((v) => (
+        links.filter((v) => v.key !== "testimoni").map((v) => (
           <a
             href={v.url}
             class="block text-white/70 text-sm mb-3 hover:text-white transition-colors"
@@ -46,7 +46,7 @@ import { MapPin, Clock } from "@lucide/astro";
             href={`/layanan/${s.id}/`}
             class="block text-white/70 text-sm mb-3 hover:text-white transition-colors"
           >
-            Cuci {s.name}
+            {s.navLabel ?? `Cuci ${s.name}`}
           </a>
         ))
       }
@@ -98,6 +98,6 @@ import { MapPin, Clock } from "@lucide/astro";
   <div
     class="max-w-7xl mx-auto mt-12 pt-6 border-t border-white/10 text-center text-white/50 text-sm"
   >
-    © {new Date().getFullYear()} {company.name}. {company.tagline}.
+    © {new Date().getFullYear()} {company.name}.
   </div>
 </footer>

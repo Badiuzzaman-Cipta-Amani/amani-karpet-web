@@ -1,0 +1,47 @@
+---
+import { whatsappUrl } from "@/utils/whatsapp";
+import { PARTNERSHIP_WA_MESSAGE } from "@/utils/partnership";
+import { Whatsapp } from "simple-icons-astro";
+---
+
+<!-- Built from the site's own parts: the dot-label + heading of the other
+     sections, the hero's WhatsApp button, and the hero's dot backdrop on white. -->
+<section id="kemitraan" class="relative overflow-hidden bg-white py-24 lg:py-32 px-6">
+  <div class="partnership-dots absolute inset-0" aria-hidden="true"></div>
+
+  <div class="relative max-w-2xl mx-auto text-center">
+    <p
+      class="inline-flex items-center gap-2 text-sm font-semibold text-amani-blue mb-4"
+    >
+      <span class="size-2 rounded-full bg-amani-yellow"></span> Kemitraan
+    </p>
+    <h2
+      class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-amani-blue-dark tracking-tight mb-5 text-balance"
+    >
+      Punya usaha di Sukabumi? Mari bermitra dengan{" "}
+      <span class="text-amani-blue-light">Amani Karpet</span>
+    </h2>
+    <p class="text-slate-600 text-lg leading-relaxed mb-9">
+      Amani Karpet terbuka untuk bekerja sama dengan usaha dan lembaga di Sukabumi.
+      Ceritakan usaha Anda lewat WhatsApp, lalu kita bahas bentuk kerja samanya
+      bersama.
+    </p>
+    <a
+      href={whatsappUrl(PARTNERSHIP_WA_MESSAGE)}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 bg-amani-yellow text-amani-blue-dark px-8 py-4 rounded-full font-bold shadow-lg shadow-amani-yellow/25 hover:bg-amani-yellow-300 transition-colors"
+    >
+      <Whatsapp class="size-5" /> Ajukan kemitraan
+    </a>
+  </div>
+</section>
+
+<style>
+  /* Same grid, dot size, and top-down fade as .hero-dots, in brand blue on white. */
+  .partnership-dots {
+    background-image: radial-gradient(var(--color-amani-blue-200) 1.5px, transparent 1.5px);
+    background-size: 26px 26px;
+    mask-image: linear-gradient(to bottom, black 25%, transparent 95%);
+  }
+</style>

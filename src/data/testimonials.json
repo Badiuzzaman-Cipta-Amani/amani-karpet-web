@@ -1,58 +1,170 @@
 [
   {
     "id": 1,
-    "name": "Ibu Rina",
-    "role": "Pelanggan, Cisaat",
+    "name": "Ema Sumartini",
     "rating": 5,
-    "text": "Karpet ruang tamu yang sudah lama bau apek jadi wangi lagi. Dijemput pagi, besok sorenya sudah diantar, kering sempurna."
+    "date": "2026-10-30",
+    "text": "Baru pertama kali mencuci karpet di Amani Laundry, tapi alhamdulillah puas. Insyaallah berlangganan. Terima kasih.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25jNUxVRk5PR1ZJZWxnNVpEUXdibWw0Vm1OcGEzYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOnc5LUFNOGVIelg5ZDQwbml4VmNpa3c%7C%7C?hl=id"
   },
   {
     "id": 2,
-    "name": "Pak Dedi",
-    "role": "DKM Masjid, Cibadak",
+    "name": "Risman Nurfalah",
     "rating": 5,
-    "text": "Karpet masjid kami 40 meter dicuci semua tanpa mengganggu jadwal salat. Timnya rapi dan tepat waktu. Terima kasih Amani."
+    "date": "2026-09-09",
+    "text": "Laundry yang sangat memuaskan. Karpet jadi benar-benar bersih dan wangi, enggak menyesal mencuci di sini. Customer service-nya ramah dan fast response. Barang dijemput dan diantar. Insyaallah akan jadi langganan untuk cuci-cuci.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tGM1JWOTVRemhWTkVkR1FuaG9lRzFIYmtRMGJtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOkF3RV95QzhVNEdGQnhoeG1HbkQ0bmc%7C%7C?hl=id"
   },
   {
     "id": 3,
-    "name": "Mbak Sari",
-    "role": "Pelanggan, Sukabumi Kota",
+    "name": "Steph Shady",
     "rating": 5,
-    "text": "Karpet shaggy tebal yang saya kira sudah tidak bisa diselamatkan ternyata bersih total. Bulunya kembali lembut."
+    "date": "2026-09-05",
+    "text": "Tempat laundry karpet yang direkomendasikan. Pelayanannya juga cepat, enggak lambat. Yang paling disukai adalah biaya antarnya yang relatif sangat murah dibanding yang lain. Customer service-nya juga tanggap, enggak slow response. Nice untuk Amani, semoga konsisten memberi yang terbaik untuk customer-nya.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tkcVVGWnJTelpCVWtVemRIcG5aeTFTUm1oalpIYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOkdqUFZrSzZBUkUzdHpnZy1SRmhjZHc%7C%7C?hl=id"
   },
   {
     "id": 4,
-    "name": "Bu Ani",
-    "role": "Pemilik Kos, Gunungpuyuh",
+    "name": "Dony Yulianto",
     "rating": 5,
-    "text": "Sudah langganan untuk semua karpet kamar kos. Harganya masuk akal dan pelayanannya konsisten dari awal."
+    "date": "2026-09-03",
+    "text": "Sangat membantu sekali. Terima kasih banyak, Amani Laundry Karpet dan Pakaian Cikiray.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xKTlJWUnphakprUVdJeGIxVlpVVzE2WTFOWmJtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOlJNRVRzajJkQWIxb1VZUW16Y1NZbmc%7C%7C?hl=id"
   },
   {
     "id": 5,
-    "name": "Pak Hendra",
-    "role": "Pengelola Kantor, Cisaat",
+    "name": "Iit Rustiwan",
     "rating": 5,
-    "text": "Karpet kantor dua lantai selesai dalam sehari. Noda kopi yang sudah bertahun-tahun ikut hilang."
+    "date": "2026-07-11",
+    "text": "Walaupun saya baru sekali mencuci karpet dan surpet, hasilnya sangat memuaskan, bersih dan wangi. Pelayanannya ramah dan enggak repot bawa-bawa karena ada layanan antar jemput.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tNMmR6SlBiVE41WkcxVFNrOXRTbUpCTUhGMExVRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOkM2dzJPbTN5ZG1TSk9tSmJBMHF0LUE%7C%7C?hl=id"
   },
   {
     "id": 6,
-    "name": "Ibu Lestari",
-    "role": "Pelanggan, Cikiray",
+    "name": "Nurul Hidayati",
     "rating": 5,
-    "text": "Adminnya responsif di WhatsApp, kurirnya sopan. Karpet bayi dicuci dengan deterjen yang aman, saya jadi tenang."
+    "date": "2026-07-10",
+    "text": "Saya laundry karpet yang hampir setahun enggak dipakai. Kondisi karpetnya keras kena hujan karena disimpan di luar rumah. Tahu Amani Laundry bisa antar jemput, ya sudah, gas saja. Hasilnya alhamdulillah bersih, wangi juga. Thank you, Amani Laundry, sukses selalu!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21zeFJ6Sm1WblpTYmpWVlVXVkhWMHAzWVZselJFRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOmsxRzJmVnZSbjVVUWVHV0p3YVlzREE%7C%7C?hl=id"
   },
   {
     "id": 7,
-    "name": "Kang Asep",
-    "role": "Pelanggan, Cibolang",
+    "name": "Fitriana Namirah",
     "rating": 5,
-    "text": "Gratis antar jemput itu yang bikin saya pilih Amani. Tinggal chat, karpet dijemput, beres."
+    "date": "2026-07-10",
+    "text": "Pelayanan ramah, cepat, dan harga terjangkau. Cuci karpetnya bersih sekali dan wangi. Terima kasih, Amani Laundry Karpet Cisaat.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pZM1oydDRTRmx1Yld0d1pISlVVM2hDWVc1ZlIxRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOjY3Z2t4SFlubWtwZHJUU3hCYW5fR1E%7C%7C?hl=id"
   },
   {
     "id": 8,
-    "name": "Ustadz Fauzi",
-    "role": "DKM Musala, Karamat",
+    "name": "nyimas rupaedah",
     "rating": 5,
-    "text": "Karpet musala jadi seperti baru. Jemaah sampai bertanya apakah kami ganti karpet."
+    "date": "2026-07-10",
+    "text": "Karpetnya bersih. Pelayanannya juga bagus dan komunikatif. Thank you!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21WTVgyMWthekJzWXpndGNGRXhhelZtV1dsSGVYYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOmVMX21kazBsYzgtcFExazVmWWlHeXc%7C%7C?hl=id"
+  },
+  {
+    "id": 9,
+    "name": "M Gallant Maulfi yusuf",
+    "rating": 5,
+    "date": "2026-07-10",
+    "text": "Tempat laundry yang sangat bagus. Admin dan karyawannya ramah. Wangi karpetnya awet banget, mantap sekali!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xOVlYwUjROVlF0TVY5SGRqUkhSRjlsV0VsM2FtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOlNVV0R4NVQtMV9HdjRHRF9lWEl3amc%7C%7C?hl=id"
+  },
+  {
+    "id": 10,
+    "name": "Lilis Maulida",
+    "rating": 5,
+    "date": "2026-07-10",
+    "text": "Untuk pertama kalinya laundry karpet di Amani Laundry Karpet Cisaat. Saya tahu lewat Facebook. Adminnya ramah, karpet langsung diambil ke rumah, pelayanan baik, dan hasil cuciannya bersih dan wangi. Terima kasih, Amani Laundry. Next jadi langganan.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25rdGFUSkNiRjlaUm5OSWNHMTBhM1JSZWpWaGNtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOnktaTJCbF9ZRnNIcG10a3RRejVhcmc%7C%7C?hl=id"
+  },
+  {
+    "id": 11,
+    "name": "Tubagus Hugo",
+    "rating": 5,
+    "date": "2026-04-05",
+    "text": "Selalu muncul iklannya, jadi penasaran. Cek Google Maps, sudah banyak testimoni bagus. Setuju dengan testimoninya, bagus. Adminnya ramah, dan yang paling penting informasinya jelas ada di Google. Soalnya takut karpet rusak. Pertahankan!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21aSk9GVk9UbWxwY1hNeU9VcFNXWFp0VlU1TlEwRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOmZJOFVOTmlpcXMyOUpSWXZtVU5NQ0E%7C%7C?hl=id"
+  },
+  {
+    "id": 12,
+    "name": "Naomi 0405",
+    "rating": 5,
+    "date": "2026-04-04",
+    "text": "Admin ramah, proses cepat, cuci karpet bersih, wangi juga, dan bisa diantar jemput lagi. Jadi aman, enggak ribet buat customer yang sibuk kayak aku. Terima kasih!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25WVGJtOTJVamhWYUhBMk9UUlZha3BDTjBoSk1VRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOnVTbm92UjhVaHA2OTRVakpCN0hJMUE%7C%7C?hl=id"
+  },
+  {
+    "id": 13,
+    "name": "Euis fatimah",
+    "rating": 5,
+    "date": "2026-04-03",
+    "text": "Terima kasih, Amani Laundry Karpet. Murah, bersih, wangi, diantar jemput pula ke rumah. Barakallah.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2t0TWNEZ3dNWFV4UlY5MlpqVmZOMGh5WXpOalEzYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOktMcDgwMXUxRV92ZjVfN0hyYzNjQ3c%7C%7C?hl=id"
+  },
+  {
+    "id": 14,
+    "name": "Elin Herlina",
+    "rating": 5,
+    "date": "2026-04-02",
+    "text": "Bisa antar jemput. Hasil laundry karpetnya wangi, lumayan awet wanginya.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2tWNU9XSlRVV0ozUkc1b1FqUmxSazlpU0Y5aGIwRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOkV5OWJTUWJ3RG5oQjRlRk9iSF9hb0E%7C%7C?hl=id"
+  },
+  {
+    "id": 15,
+    "name": "kaepjjang",
+    "rating": 5,
+    "date": "2026-04-01",
+    "text": "Jujur, awalnya agak trauma laundry karpet karena pengalaman sebelumnya kurang enak: hasilnya enggak bersih, masih bau, dan pelayanannya juga kurang nyaman. Tapi pas coba Amani Laundry Karpet Sukabumi, langsung cocok. Adminnya ramah dan gampang diajak komunikasi, chat di WhatsApp juga fast response, jadi enggak bikin menunggu. Prosesnya jelas dan rapi, bahkan ada gratis antar jemput yang super membantu. Pas karpet balik, benar-benar bikin kaget. Bersihnya maksimal, wanginya enak dan segar, sampai berasa kayak pakai karpet baru lagi. Benar-benar puas sama hasil dan pelayanannya. Akhirnya menemukan tempat laundry karpet yang bisa dipercaya.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2pGT1YwWjNNM2xxTm5aWVYwSmlRV0ZITVhOaVpGRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOjFOV0Z3M3lqNnZYV0JiQWFHMXNiZFE%7C%7C?hl=id"
+  },
+  {
+    "id": 16,
+    "name": "Mira Kusmianti",
+    "rating": 5,
+    "date": "2026-04-01",
+    "text": "Alhamdulillah, mau mencuci karpet sekarang enggak pakai ribet. Enggak harus antar sendiri dan keliling cari laundry yang menerima. Kalau pas bawa karpet berat-berat, eh, laundry-nya menolak. Sakitnya tuh di sini, di hati dan di kaki. Pegal, Bro. Senangnya Amani Laundry menerima jasa antar jemput dan pengerjaannya pun menggunakan mesin-mesin canggih. Hasilnya bersih dan wangi. Aku sudah dua kali mencuci di sini. Nanti mau mencuci lagi. Enggak ribet, terima bersih, tinggal bayar. Harganya pun bersahabat. Pelayanan baik. Terima kasih, Amani Laundry, sudah lewat di berandaku sehingga memudahkan pekerjaanku mencuci karpet.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25OT1UxZHhha281Yms1cVlVdGFhbEJSVWpsc2JXYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOnNOU1dxako5bk5qYUtaalBRUjlsbWc%7C%7C?hl=id"
+  },
+  {
+    "id": 17,
+    "name": "Heri Suhendar",
+    "rating": 5,
+    "date": "2026-03-31",
+    "text": "Adminnya ramah, karpet harum dan bersih, bisa antar jemput lagi. Top markotop!",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT200MVgyWnlkR1ozYXpJdGJFRlBjMHhDTms1UGVtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOm41X2ZydGZ3azItbEFPc0xCNk5Pemc%7C%7C?hl=id"
+  },
+  {
+    "id": 18,
+    "name": "Nabilla Putri Aryani",
+    "rating": 5,
+    "date": "2026-03-31",
+    "text": "Pelayanannya baik banget, terus humble, fast response di WhatsApp juga. Karpetnya benar-benar enggak gagal, harum banget dan bersih.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT25CbWEwRnpTVkYwZUVsa04xcFhVemxSZURoM01VRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOnBma0FzSVF0eElkN1pXUzlReDh3MUE%7C%7C?hl=id"
+  },
+  {
+    "id": 19,
+    "name": "labiba Lathifah",
+    "rating": 5,
+    "date": "2026-01-22",
+    "text": "Cuci karpet recommended banget. Bisa dijemput ke rumah.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xvelNpMDNWbXBKUTBOdU4yeHFVR2x3Ym05bWFWRRAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOlozSi03VmpJQ0NuN2xqUGlwbm9maVE%7C%7C?hl=id"
+  },
+  {
+    "id": 20,
+    "name": "Annie Unus",
+    "rating": 5,
+    "date": "2025-11-24",
+    "text": "Terima kasih, ya. Hasilnya sangat memuaskan. Baru tahu ada tempat cuci karpet yang dekat. Semoga usahanya tambah maju. Bersih dan wangi.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT214SmQwWkZOMDlSUjBkYWNWZHZPR05xV0c5SU1tYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOmxJd0ZFN09RR0dacVdvOGNqWG9IMmc%7C%7C?hl=id"
+  },
+  {
+    "id": 21,
+    "name": "Ilmi Ilmi",
+    "rating": 5,
+    "date": "2025-11-17",
+    "text": "Bingung awalnya mau cari laundry karpet, soalnya besar dan tebal. Akhirnya cocok di Amani Laundry karena ada antar jemput dan ada mesin pengeringnya, jadi lebih percaya kalau ini serius untuk jasa laundry karpet.",
+    "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT21SQlVXMUxla3hyT0VaVWNucFFkbUpUUVZOd1JtYxAB!2m1!1s0x0:0x838f951c8fd18b59!3m1!1s2@1:CAIQACodChtycF9oOmRBUW1LekxrOEZUcnpQdmJTQVNwRmc%7C%7C?hl=id"
   }
 ]

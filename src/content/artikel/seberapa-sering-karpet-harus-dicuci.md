@@ -2,13 +2,14 @@
 title: "Seberapa Sering Karpet Harus Dicuci? Panduan Rumah, Kantor, dan Masjid"
 description: "Jadwal ideal cuci karpet berbeda untuk rumah, kantor, kos, dan masjid. Simak panduan frekuensinya, tanda karpet sudah perlu dicuci, dan cara merawatnya di antara jadwal cuci."
 publishedAt: 2026-09-29
+updatedAt: 2026-12-14
 image: "https://images.unsplash.com/photo-1693147119746-381a5c1917fe"
 imageAlt: "Karpet ruang tamu bermotif merah yang perlu dicuci secara berkala"
 tags: ["perawatan karpet", "jadwal cuci karpet"]
 service: "cuci-karpet-kantor-hotel"
 ---
 
-Karpet terlihat bersih belum tentu benar-benar bersih. Debu halus, tungau, kulit mati, dan sisa makanan masuk ke dasar serat dan tidak selalu terlihat dari permukaan. Karena itu, mencuci karpet sebaiknya mengikuti jadwal. Jadwalnya tergantung di mana karpet itu dipakai dan seberapa ramai orang yang melewatinya.
+Debu halus, tungau, kulit mati, dan remah makanan turun ke dasar serat, di bawah bagian yang terlihat dari atas. Karpet bisa tampak bersih berbulan-bulan sementara kotorannya terus menumpuk. Karena itu, mencuci karpet sebaiknya mengikuti jadwal. Jadwalnya tergantung di mana karpet itu dipakai dan seberapa ramai orang yang melewatinya.
 
 ## Panduan frekuensi cuci karpet
 
@@ -57,6 +58,6 @@ Mencuci karpet secara berkala akan lebih efektif jika dibarengi perawatan harian
 
 ## Kenapa jangan menunda terlalu lama?
 
-Kotoran yang dibiarkan menumpuk bekerja seperti amplas. Setiap kali karpet diinjak, butiran pasir dan debu menggesek serat dari dalam. Lama-lama serat menjadi rapuh, warna memudar, dan karpet lebih cepat rusak. Karpet yang dicuci berkala juga lebih awet.
+Kotoran yang dibiarkan menumpuk bekerja seperti amplas. Setiap kali karpet diinjak, butiran pasir dan debu menggesek serat dari dalam. Lama-lama serat menjadi rapuh, warna memudar, dan jalur yang sering diinjak terlihat lebih pudar daripada bagian lain.
 
-Kalau Anda di Sukabumi, Amani Laundry Karpet bisa membantu menjaga jadwal itu. Lihat [semua layanan kami](/layanan/) dan pesan lewat WhatsApp. Karpet dijemput dan diantar kembali secara gratis.
+Kalau Anda di Sukabumi, Amani Laundry Karpet bisa membantu menjaga jadwal itu. Lihat [semua layanan kami](/layanan/) dan pesan lewat WhatsApp. Karpet dijemput dan diantar kembali, gratis untuk 3 km pertama.

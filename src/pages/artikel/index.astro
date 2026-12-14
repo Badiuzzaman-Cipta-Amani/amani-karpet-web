@@ -12,7 +12,7 @@ import { ArrowRight } from "@lucide/astro";
 const articles = (await getCollection("artikel")).sort(byNewest);
 const title = "Artikel Tips Perawatan Karpet & Laundry Karpet Sukabumi";
 const description =
-  "Kumpulan artikel seputar laundry karpet Sukabumi: tips merawat karpet, menghilangkan bau apek, jadwal cuci karpet, hingga cara kerja laundry antar jemput gratis.";
+  "Panduan merawat dan mencuci karpet dari tim Amani Laundry Karpet Sukabumi: bau apek, karpet kena banjir, noda, jadwal cuci, dan cuci karpet masjid sebelum Ramadan.";
 const breadcrumbs = [
   { name: "Beranda", url: "/" },
   { name: "Artikel", url: "/artikel/" },
@@ -40,9 +40,8 @@ const breadcrumbs = [
   <Navbar currentPage="artikel" />
   <main>
     <PageHero
-      title="Artikel seputar perawatan karpet"
-      eyebrow="Artikel"
-      description="Tips merawat karpet di rumah, kantor, dan masjid, ditulis oleh tim Amani Laundry Karpet berdasarkan pengalaman mencuci karpet setiap hari di Sukabumi."
+      title="Artikel"
+      description="Artikel seputar karpet, dari tips & trik, informasi umum, dll"
       breadcrumbs={breadcrumbs}
     />
 

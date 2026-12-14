@@ -17,7 +17,7 @@ const links = allLinks.filter((l) => l.key !== "testimoni");
 /** Only "Layanan" opens a submenu: every service page plus the full list. */
 const submenu: Record<string, { label: string; hint: string; url: string }[]> = {
   layanan: services.map((s) => ({
-    label: `Cuci ${s.name}`,
+    label: s.navLabel ?? `Cuci ${s.name}`,
     hint: s.type,
     url: `/layanan/${s.id}/`,
   })),

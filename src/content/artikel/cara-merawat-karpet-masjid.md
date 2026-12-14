@@ -1,7 +1,8 @@
 ---
-title: "Cara Merawat Karpet Masjid agar Bersih dan Awet: Panduan untuk DKM"
-description: "Panduan praktis merawat karpet masjid dan musala untuk pengurus DKM: perawatan harian, jadwal cuci, cara menangani noda, dan menyiapkan karpet sebelum Ramadan."
+title: "Cuci Karpet Masjid Sebelum Ramadan 2027: Panduan DKM"
+description: "Panduan DKM: kapan memesan cuci karpet masjid sebelum Ramadan 2027, perawatan harian, menangani noda, dan mencuci karpet tanpa mengganggu jadwal salat."
 publishedAt: 2026-10-01
+updatedAt: 2026-12-14
 image: "https://images.unsplash.com/photo-1582574736964-02de9666c77f"
 imageAlt: "Karpet sajadah roll merah di ruang salat masjid"
 tags: ["karpet masjid", "perawatan karpet"]
@@ -10,10 +11,20 @@ service: "cuci-karpet-masjid"
 
 Karpet masjid dipakai lima kali sehari, setiap hari, oleh banyak jemaah. Di atasnya orang bersujud, duduk mendengarkan kajian, dan anak-anak belajar mengaji. Wajar jika kebersihannya menjadi perhatian utama pengurus DKM.
 
-Masalahnya, karpet masjid berukuran besar dan berat. Mencucinya sendiri butuh banyak tenaga, tempat menjemur yang luas, dan waktu yang tidak sebentar.
-## Perawatan harian dan mingguan
+Karpet masjid juga berukuran besar dan berat. Mencucinya sendiri butuh banyak tenaga, tempat menjemur yang luas, dan waktu yang tidak sebentar. Karena itu, sebagian besar pekerjaan sebaiknya dicicil lewat perawatan harian, dan pencucian menyeluruh cukup dijadwalkan beberapa kali setahun.
 
-Perawatan kecil yang konsisten jauh lebih efektif daripada menunggu karpet sangat kotor.
+## Kapan memesan cuci karpet sebelum Ramadan 2027
+
+Berdasarkan perhitungan kalender hijriah, 1 Ramadan 1448 H diperkirakan jatuh sekitar 8 Februari 2027. Tanggal resminya baru ditetapkan Kementerian Agama lewat sidang isbat menjelang hari itu.
+
+Pekan-pekan terakhir sebelum Ramadan biasanya paling ramai, karena banyak DKM ingin karpetnya bersih untuk tarawih. Januari dan Februari juga masih musim hujan di Jawa Barat, sehingga karpet tebal butuh waktu kering lebih lama. Kami menyarankan pengurus:
+
+1. **Menghubungi jasa cuci karpet paling lambat pertengahan Januari 2027**, sambil mengirim foto dan perkiraan panjang karpet.
+2. **Menjadwalkan pencucian selesai satu sampai dua minggu sebelum Ramadan.** Sisa waktunya berguna kalau ada karpet yang perlu dicuci ulang atau dikeringkan lebih lama.
+
+Kalau masjid tetap dipakai salat berjamaah selama proses berjalan, lihat bagian [mencuci tanpa mengganggu jadwal salat](#mencuci-tanpa-mengganggu-jadwal-salat) di bawah.
+
+## Perawatan harian dan mingguan
 
 - **Sedot debu setiap hari atau setidaknya setelah salat Jumat.** Debu, pasir, dan rambut paling banyak terbawa saat jemaah ramai.
 - **Sediakan keset yang cukup di pintu masuk dan tempat wudu.** Kaki yang masih basah adalah sumber utama lembap pada karpet masjid.
@@ -56,4 +67,4 @@ Mencuci karpet masjid sendiri memang bisa dilakukan secara gotong royong, tetapi
 
 Jasa cuci karpet masjid yang berpengalaman punya mesin berkapasitas besar, tempat pengeringan yang memadai, dan tim untuk membongkar serta memasang kembali karpet.
 
-Amani Laundry Karpet melayani [cuci karpet masjid dan musala di Sukabumi](/layanan/cuci-karpet-masjid/). Kami jemput, cuci, dan pasang kembali karpet sesuai jadwal yang disepakati dengan pengurus DKM, dengan antar jemput gratis.
+Amani Laundry Karpet melayani [cuci karpet masjid dan musala di Sukabumi](/layanan/cuci-karpet-masjid/). Kami jemput, cuci, dan pasang kembali karpet sesuai jadwal yang disepakati dengan pengurus DKM. Antar jemputnya gratis untuk 3 km pertama.

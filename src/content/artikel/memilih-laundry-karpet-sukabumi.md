@@ -2,6 +2,7 @@
 title: "Laundry Karpet Sukabumi: 7 Hal yang Perlu Dicek Sebelum Memilih"
 description: "Mau pakai laundry karpet di Sukabumi? Cek tujuh hal ini dulu: cara cuci, pengeringan, deterjen, antar jemput, kejelasan harga, sampai cara mereka menangani noda."
 publishedAt: 2026-09-08
+updatedAt: 2026-12-14
 image: "https://images.unsplash.com/photo-1711563880414-c3be6fdedc2d"
 imageAlt: "Gulungan karpet bersih hasil laundry karpet di Sukabumi yang siap diantar"
 tags: ["laundry karpet sukabumi", "tips memilih jasa"]
@@ -20,9 +21,9 @@ Tanyakan saja: "Karpetnya dicuci pakai apa?" Jawaban yang jelas menandakan prose
 
 ## 2. Bagaimana cara mereka mengeringkan karpet?
 
-Di Sukabumi yang udaranya sejuk dan sering hujan, cara pengeringan paling menentukan hasil akhir. Karpet yang hanya dijemur di bawah matahari bisa terlihat kering di permukaan, tetapi bagian dasarnya masih lembap. Hasilnya: bau apek muncul dua atau tiga hari setelah karpet kembali ke rumah.
+Di Sukabumi yang udaranya sejuk dan sering hujan, cara pengeringan paling menentukan hasil akhir. Karpet yang hanya dijemur di bawah matahari bisa terlihat kering di permukaan, sementara bagian dasarnya masih lembap. Dua atau tiga hari setelah karpet kembali ke rumah, bau apek mulai tercium.
 
-Laundry karpet yang baik tidak akan mengantar karpet sebelum benar-benar kering sampai ke serat terdalam, apa pun cuacanya.
+Tanyakan apakah mereka punya mesin atau ruang pengering, dan apakah karpet baru diantar setelah kering sampai ke dasar serat. Seorang pelanggan kami menulis di ulasan Google bahwa ia memilih Amani karena "ada mesin pengeringnya, jadi lebih percaya kalau ini serius untuk jasa laundry karpet".
 
 ## 3. Deterjen apa yang dipakai?
 
@@ -42,10 +43,10 @@ Laundry yang jujur akan meminta foto dan ukuran karpet, lalu menjelaskan rincian
 
 ## 6. Apakah mereka jujur soal noda?
 
-Tidak semua noda bisa hilang 100 persen. Noda pemutih, noda cat, atau noda yang sudah bertahun-tahun kadang hanya bisa disamarkan. Jasa cuci karpet yang bisa dipercaya akan memeriksa karpet dan memberi tahu Anda kemungkinan hasilnya sejak awal, bukan menjanjikan semuanya akan hilang.
+Tidak semua noda bisa hilang 100 persen. Noda pemutih, noda cat, atau noda yang sudah bertahun-tahun kadang hanya bisa disamarkan. Jasa cuci karpet yang bisa dipercaya akan memeriksa karpet dan memberi tahu Anda kemungkinan hasilnya sejak awal.
 
 ## 7. Apa kata pelanggan sebelumnya?
 
-Baca ulasan di Google Maps atau tanya tetangga yang pernah memakai jasanya. Perhatikan ulasan yang menyebut hal spesifik: ketepatan waktu, karpet yang benar-benar kering, sikap kurir, dan respons admin. Ulasan seperti itu jauh lebih berguna daripada sekadar bintang lima tanpa cerita.
+Baca ulasan di Google Maps atau tanya tetangga yang pernah memakai jasanya. Perhatikan ulasan yang menyebut hal spesifik: ketepatan waktu, karpet yang benar-benar kering, sikap kurir, dan respons admin. Ulasan seperti itu lebih berguna daripada bintang lima tanpa cerita. Baca juga ulasan berbintang rendah dan lihat apakah pemilik usaha menanggapinya.
 
-Di Amani Laundry Karpet, semua karpet dicuci dengan mesin khusus, dikeringkan sampai tuntas, dan [antar jemputnya gratis untuk area Sukabumi](/layanan/). Kalau Anda ingin tahu perkiraan biayanya, kirim saja foto dan ukuran karpet lewat WhatsApp.
+Di Amani Laundry Karpet, semua karpet dicuci dengan mesin khusus, dikeringkan sampai tuntas, dan [antar jemputnya gratis untuk 3 km pertama](/layanan/). Kalau Anda ingin tahu perkiraan biayanya, kirim saja foto dan ukuran karpet lewat WhatsApp.

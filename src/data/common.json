@@ -1,8 +1,8 @@
 {
   "company": {
     "name": "Amani Laundry Karpet",
-    "tagline": "Laundry Karpet Antar Jemput Gratis",
-    "description": "Amani Laundry Karpet adalah jasa cuci karpet profesional di Sukabumi. Karpet tipis, karpet tebal, hingga karpet masjid kami bersihkan dengan mesin dan deterjen khusus, lalu diantar kembali ke rumah Anda dalam kondisi bersih, wangi, dan kering sempurna.",
+    "tagline": "Laundry Karpet Sukabumi, Gratis Antar Jemput 3 KM",
+    "description": "Amani Laundry Karpet adalah jasa cuci karpet di Cisaat, Sukabumi. Karpet tipis, karpet tebal, sampai karpet masjid kami jemput, cuci dengan mesin dan deterjen khusus karpet, keringkan sampai ke dasar serat, lalu antar kembali ke tempat Anda.",
     "address": "Ruko Bumi Asri, Jl. Cikiray-Cijambu No. A6, Sukamanah, Kec. Cisaat, Kabupaten Sukabumi, Jawa Barat 43152",
     "hours": "Setiap hari, 08.00 - 20.00 WIB",
     "mapsUrl": "https://maps.google.com/?q=Amani+Laundry+Karpet+Cisaat+Cikiray"
@@ -15,6 +15,7 @@
     { "key": "beranda", "label": "Beranda", "url": "/" },
     { "key": "tentang", "label": "Tentang Kami", "url": "/tentang-kami/" },
     { "key": "layanan", "label": "Layanan", "url": "/layanan/" },
+    { "key": "kemitraan", "label": "Kemitraan", "url": "/#kemitraan" },
     { "key": "artikel", "label": "Artikel", "url": "/artikel/" },
     { "key": "testimoni", "label": "Testimoni", "url": "/#testimoni" }
   ]

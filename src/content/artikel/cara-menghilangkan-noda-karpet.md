@@ -69,4 +69,4 @@ Beberapa noda adalah kerusakan pada warna, sehingga tidak ada pembersih yang bis
 
 Kami selalu memberi tahu pelanggan sejak awal jika ada noda yang kemungkinan hanya bisa disamarkan.
 
-Kalau noda sudah terlalu banyak atau tidak hilang dengan cara di atas, karpet perlu dicuci menyeluruh. Amani Laundry Karpet melayani [cuci karpet rumah, kantor, hotel, dan masjid](/layanan/) di Sukabumi dengan antar jemput gratis. Kirim foto nodanya ke WhatsApp agar kami bisa memperkirakan hasilnya sebelum karpet dijemput.
+Kalau noda sudah terlalu banyak atau tidak hilang dengan cara di atas, karpet perlu dicuci menyeluruh. Amani Laundry Karpet melayani [cuci karpet rumah, kantor, hotel, dan masjid](/layanan/) di Sukabumi, dengan antar jemput gratis untuk 3 km pertama. Kirim foto nodanya ke WhatsApp agar kami bisa memperkirakan hasilnya sebelum karpet dijemput.

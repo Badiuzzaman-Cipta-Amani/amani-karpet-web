@@ -2,13 +2,14 @@
 title: "Laundry Antar Jemput Gratis: Cara Kerja dan yang Perlu Disiapkan"
 description: "Bagaimana sebenarnya laundry antar jemput gratis bekerja? Penjelasan alurnya, keuntungannya, dan hal yang perlu Anda siapkan sebelum kurir datang menjemput karpet."
 publishedAt: 2026-09-15
+updatedAt: 2026-12-14
 image: "https://images.unsplash.com/photo-1763479168456-779fb5cd361b"
 imageAlt: "Kurir laundry antar jemput gratis memanggul gulungan karpet"
 tags: ["laundry antar jemput gratis", "laundry karpet sukabumi"]
 service: "cuci-karpet-tebal"
 ---
 
-"Laundry antar jemput gratis" sekarang menjadi salah satu kata kunci yang paling sering dicari orang ketika ingin mencuci karpet, bed cover, atau barang besar lainnya. Alasannya sederhana: barang-barang itu berat dan merepotkan kalau harus dibawa sendiri.
+Karpet ruang tamu ukuran 2 x 3 meter sudah berat saat kering, dan hampir mustahil dibawa dengan motor. Salah satu pelanggan kami menceritakannya di ulasan Google: "Kalau pas bawa karpet berat-berat, eh, laundry-nya menolak. Sakitnya tuh di sini, di hati dan di kaki." Karena itu, untuk karpet, layanan antar jemput hampir wajib ada.
 
 Berikut cara kerja layanan antar jemput gratis dan hal yang perlu Anda siapkan, dengan contoh dari layanan laundry karpet kami di Sukabumi.
 
@@ -16,7 +17,7 @@ Berikut cara kerja layanan antar jemput gratis dan hal yang perlu Anda siapkan, 
 
 Laundry antar jemput gratis adalah layanan di mana kurir laundry datang ke rumah atau kantor Anda untuk mengambil barang kotor, lalu mengantarnya kembali setelah bersih, tanpa ongkos kirim tambahan. Anda hanya membayar biaya cucinya.
 
-Untuk karpet, layanan ini hampir wajib ada. Karpet ruang tamu ukuran sedang bisa sulit diangkut dengan motor, dan karpet basah jauh lebih berat lagi. Tanpa antar jemput, kebanyakan orang akhirnya menunda mencuci karpet berbulan-bulan.
+Tanpa antar jemput, banyak orang akhirnya menunda mencuci karpet berbulan-bulan, karena urusan mengangkutnya lebih merepotkan daripada mencucinya.
 
 ## Bagaimana alurnya?
 
@@ -34,7 +35,7 @@ Anda tidak perlu keluar rumah sama sekali.
 
 Biasanya karena laundry tersebut melayani area tertentu saja, sehingga kurir bisa menjemput beberapa pelanggan dalam satu rute. Ongkos perjalanan jadi lebih efisien dan bisa ditanggung oleh usaha laundry-nya.
 
-Konsekuensinya, layanan gratis ini biasanya berlaku untuk wilayah tertentu. Di Amani Laundry Karpet, antar jemput gratis berlaku untuk area Sukabumi. Kalau lokasi Anda di luar area itu, admin akan mengonfirmasi lebih dulu lewat WhatsApp.
+Konsekuensinya, layanan gratis ini biasanya berlaku untuk wilayah tertentu. Di Amani Laundry Karpet, antar jemput gratis berlaku untuk 3 km pertama dari workshop kami di Cisaat. Kalau lokasi Anda lebih jauh, admin akan menginformasikan biaya antar jemputnya lewat WhatsApp sebelum karpet dijemput.
 
 ## Yang perlu disiapkan sebelum kurir datang
 
@@ -57,4 +58,4 @@ Selain tidak perlu mengangkat karpet sendiri, laundry antar jemput gratis punya 
 
 Sebelum memesan, pastikan Anda tahu area layanannya dan minta penjelasan harga sebelum penjemputan.
 
-Kalau Anda tinggal di Sukabumi, Anda bisa melihat [semua layanan laundry karpet kami](/layanan/), mulai dari [karpet tebal dan shaggy](/layanan/cuci-karpet-tebal/) sampai [karpet masjid](/layanan/cuci-karpet-masjid/). Semuanya sudah termasuk antar jemput gratis.
+Kalau Anda tinggal di Sukabumi, Anda bisa melihat [semua layanan laundry karpet kami](/layanan/), mulai dari [karpet tebal dan shaggy](/layanan/cuci-karpet-tebal/) sampai [karpet masjid](/layanan/cuci-karpet-masjid/). Semuanya bisa dijemput, dan antar jemputnya gratis untuk 3 km pertama.

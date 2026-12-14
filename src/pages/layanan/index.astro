@@ -3,7 +3,6 @@ import MainLayout from "@/layouts/MainLayout.astro";
 import Navbar from "@/components/base/Navbar.astro";
 import Footer from "@/components/base/Footer.astro";
 import PageHero from "@/components/shared/PageHero.astro";
-import ProcessSection from "@/components/shared/ProcessSection.astro";
 import CTASection from "@/components/home/CTASection.astro";
 import services from "@/data/services.json";
 import {
@@ -55,7 +54,7 @@ const breadcrumbs = [
     <PageHero
       title="Layanan laundry karpet Sukabumi untuk semua jenis karpet"
       eyebrow="Layanan Kami"
-      description="Setiap jenis karpet punya cara cuci yang berbeda. Pilih layanan sesuai karpet Anda: antar jemput gratis untuk area Sukabumi, atau home service untuk sofa dan kasur yang dicuci langsung di tempat."
+      description="Setiap jenis karpet punya cara cuci yang berbeda. Pilih layanan sesuai karpet Anda: antar jemput yang gratis untuk 3 km pertama, atau home service untuk sofa dan kasur yang dicuci langsung di tempat."
       breadcrumbs={breadcrumbs}
     />
 
@@ -101,7 +100,6 @@ const breadcrumbs = [
       </div>
     </section>
 
-    <ProcessSection />
     <CTASection />
   </main>
   <Footer />

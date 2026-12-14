@@ -1,0 +1,37 @@
+---
+import { amaniPhotos } from "@/constants/photos";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className = "" } = Astro.props;
+
+// All three photos are portrait, so the tall slot gets a whole one and the
+// two stacked slots crop gently around their centres.
+const tiles = [
+  { photo: amaniPhotos.inspection, slot: "row-span-2", position: "object-[28%_center]" },
+  { photo: amaniPhotos.drying, slot: "", position: "object-center" },
+  { photo: amaniPhotos.van, slot: "", position: "object-[center_65%]" },
+];
+---
+
+<div
+  class={`grid grid-cols-[1.15fr_1fr] grid-rows-2 gap-3 sm:gap-4 h-[26rem] sm:h-[32rem] lg:h-[34rem] w-full ${className}`}
+>
+  {
+    tiles.map(({ photo, slot, position }) => (
+      <div class={`relative overflow-hidden rounded-3xl bg-slate-200 ${slot}`}>
+        <img
+          src={photo.src}
+          alt={photo.alt}
+          width={photo.width}
+          height={photo.height}
+          loading="lazy"
+          decoding="async"
+          class={`absolute inset-0 size-full object-cover ${position}`}
+        />
+      </div>
+    ))
+  }
+</div>

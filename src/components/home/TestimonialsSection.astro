@@ -1,13 +1,18 @@
 ---
 import testimonials from "@/data/testimonials.json";
-import { Star } from "@lucide/astro";
+import { ArrowUpRight, Star } from "@lucide/astro";
 
 const half = Math.ceil(testimonials.length / 2);
 const rows = [testimonials.slice(0, half), testimonials.slice(half)];
 
-/** First letter of the given name, skipping Indonesian honorifics. */
-const initial = (name: string) =>
-  name.replace(/^(Ibu|Pak|Bu|Mbak|Kang|Ustadz)\s+/, "").charAt(0);
+/** First letter of the reviewer's name, uppercased (Google names are often lowercase). */
+const initial = (name: string) => name.charAt(0).toUpperCase();
+
+const monthYear = new Intl.DateTimeFormat("id-ID", {
+  month: "short",
+  year: "numeric",
+});
+const reviewDate = (iso: string) => monthYear.format(new Date(iso));
 ---
 
 <section id="testimoni" class="bg-white py-20 lg:py-28 overflow-hidden">
@@ -21,38 +26,55 @@ const initial = (name: string) =>
     <h2
       class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-amani-blue-dark tracking-tight"
     >
-      Kata mereka tentang Amani
+      Kata pelanggan di Google Maps
     </h2>
   </div>
 
   <div class="space-y-6">
     {
       rows.map((row, i) => (
-        <div class="marquee" data-direction={i === 0 ? "right" : "left"}>
+        <div
+          class="marquee"
+          data-direction={i === 0 ? "right" : "left"}
+          style={`--marquee-duration: ${row.length * 15}s`}
+        >
           {/* Three identical groups so the track stays covered on wide screens;
               each group slides by exactly its own width, so the loop is seamless. */}
           {[0, 1, 2].map((copy) => (
             <div class="marquee-group" aria-hidden={copy > 0 ? "true" : undefined}>
               {row.map((t) => (
-                <article class="w-80 sm:w-96 shrink-0 bg-white border border-slate-200 rounded-3xl p-6 shadow-[0_2px_12px_rgba(15,31,74,0.06)]">
+                <a
+                  href={t.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  tabindex={copy > 0 ? -1 : undefined}
+                  aria-label={`Baca ulasan ${t.name} di Google Maps (buka di tab baru)`}
+                  class="group w-80 sm:w-96 shrink-0 flex flex-col bg-white hover:bg-slate-50 border border-slate-200 rounded-3xl p-6 shadow-[0_2px_12px_rgba(15,31,74,0.06)] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amani-blue"
+                >
                   <div class="flex items-center gap-3 mb-5">
-                    <span class="size-11 rounded-full bg-amani-blue-100 text-amani-blue font-bold flex items-center justify-center">
+                    <span class="size-11 shrink-0 rounded-full bg-amani-blue-100 text-amani-blue font-bold flex items-center justify-center">
                       {initial(t.name)}
                     </span>
-                    <div>
-                      <p class="font-bold text-amani-blue-dark leading-tight">
+                    <div class="min-w-0 flex-1">
+                      <p class="font-bold text-amani-blue-dark leading-tight truncate">
                         {t.name}
                       </p>
-                      <p class="text-sm text-slate-500">{t.role}</p>
+                      <p class="text-sm text-slate-500">
+                        Ulasan Google · {reviewDate(t.date)}
+                      </p>
                     </div>
+                    <ArrowUpRight
+                      aria-hidden="true"
+                      class="size-5 shrink-0 self-start text-slate-400 transition group-hover:text-amani-blue group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                    />
                   </div>
-                  <p class="text-slate-700 leading-relaxed mb-5">“{t.text}”</p>
-                  <div class="flex gap-1" aria-label={`Rating ${t.rating} dari 5`}>
+                  <p class="text-slate-700 leading-relaxed mb-5 line-clamp-5">“{t.text}”</p>
+                  <div class="mt-auto flex gap-1" aria-label={`Rating ${t.rating} dari 5`}>
                     {Array.from({ length: t.rating }).map(() => (
                       <Star class="size-4 fill-amani-yellow text-amani-yellow" />
                     ))}
                   </div>
-                </article>
+                </a>
               ))}
             </div>
           ))}
@@ -80,7 +102,7 @@ const initial = (name: string) =>
     padding-right: 1.5rem;
     flex-shrink: 0;
     will-change: transform;
-    animation: marquee-left 60s linear infinite;
+    animation: marquee-left var(--marquee-duration, 60s) linear infinite;
   }
   .marquee[data-direction="right"] .marquee-group {
     animation-name: marquee-right;

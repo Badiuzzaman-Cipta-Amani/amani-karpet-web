@@ -123,7 +123,7 @@ export function serviceSchema(service: (typeof services)[number]): Service {
     areaServed: { "@type": "City", name: "Sukabumi" },
     offers: {
       "@type": "Offer",
-      description: service.offer ?? "Gratis antar jemput untuk area Sukabumi",
+      description: service.offer ?? "Gratis antar jemput untuk 3 km pertama dari workshop di Cisaat",
       priceCurrency: "IDR",
       availability: "https://schema.org/InStock",
     },

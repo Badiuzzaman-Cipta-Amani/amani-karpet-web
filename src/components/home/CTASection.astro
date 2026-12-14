@@ -31,7 +31,7 @@ import { Whatsapp } from "simple-icons-astro";
       </h2>
       <p class="text-white/75 text-lg leading-relaxed mb-9">
         Chat kami di WhatsApp, sebutkan jenis dan ukuran karpet Anda, dan kurir
-        kami akan menjemputnya ke rumah. Gratis antar jemput untuk area Sukabumi.
+        kami akan menjemputnya ke rumah. Gratis antar jemput untuk 3 km pertama.
       </p>
       <div class="flex flex-col sm:flex-row sm:flex-wrap gap-4">
         <a
@@ -74,12 +74,13 @@ import { Whatsapp } from "simple-icons-astro";
 
 <script>
   // Scroll-linked, so scrolling back up drives the van out to the right again.
-  // The travel window starts when the roof enters the viewport and ends just
-  // before the tyres come into view, so the van parks as its body is shown.
+  // The travel window starts when the roof enters the viewport and ends once
+  // the tyres are in view, so the van keeps rolling a little longer and parks
+  // with most of its body shown.
   // Measured on car-cta.webp: the roof sits ~15% down the image (empty sky
   // above it) and the wheel arch begins ~66% down.
   const ROOF = 0.15;
-  const PARKED_AT = 0.64;
+  const PARKED_AT = 0.8;
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
   document.querySelectorAll<HTMLElement>("[data-drive]").forEach((van) => {
