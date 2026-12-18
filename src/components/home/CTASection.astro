@@ -1,6 +1,8 @@
 ---
 import { whatsappUrl } from "@/utils/whatsapp";
 import { Whatsapp } from "simple-icons-astro";
+import { Image } from "astro:assets";
+import vanPhoto from "@/assets/images/car-cta.webp";
 ---
 
 <section
@@ -12,13 +14,11 @@ import { Whatsapp } from "simple-icons-astro";
   <div
     class="relative -mt-14 mb-6 -mr-6 ml-auto w-full max-w-md lg:absolute lg:right-0 lg:bottom-0 lg:m-0 lg:w-[44%] lg:max-w-[52rem] lg:translate-y-[8%]"
   >
-    <img
-      src="/images/car-cta.webp"
+    <Image
+      src={vanPhoto}
       alt="Mobil antar jemput Amani Laundry Karpet"
-      width="1536"
-      height="1024"
-      loading="lazy"
-      decoding="async"
+      widths={[448, 640, 832, 1100, 1536]}
+      sizes="(min-width: 1024px) min(44vw, 52rem), min(100vw - 3rem, 28rem)"
       class="cta-van block w-full h-auto"
       data-drive
     />

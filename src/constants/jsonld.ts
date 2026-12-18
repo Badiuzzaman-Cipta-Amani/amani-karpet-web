@@ -110,7 +110,8 @@ export const websiteSchema: WebSite = {
   publisher: { "@id": BUSINESS_ID },
 }
 
-export function serviceSchema(service: (typeof services)[number]): Service {
+/** `image` is the page's absolute share-image URL (see ogImage in utils/images). */
+export function serviceSchema(service: (typeof services)[number], image: string): Service {
   return {
     "@type": "Service",
     "@id": serviceId(service.id),
@@ -118,7 +119,7 @@ export function serviceSchema(service: (typeof services)[number]): Service {
     serviceType: "Laundry karpet",
     description: service.metaDescription,
     url: `${SITE}/layanan/${service.id}/`,
-    image: `${service.image}?w=1200&q=80&auto=format&fit=crop`,
+    image,
     provider: { "@id": BUSINESS_ID },
     areaServed: { "@type": "City", name: "Sukabumi" },
     offers: {

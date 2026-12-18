@@ -1,4 +1,6 @@
 ---
+import Photo from "@/components/shared/Photo.astro";
+import { MapPin } from "@lucide/astro";
 import { amaniPhotos } from "@/constants/photos";
 
 interface Props {
@@ -6,30 +8,39 @@ interface Props {
 }
 
 const { class: className = "" } = Astro.props;
+const { workshop, dustBeating, loading } = amaniPhotos;
 
-// All three photos are portrait, so the tall slot gets a whole one and the
-// two stacked slots crop gently around their centres.
-const tiles = [
-  { photo: amaniPhotos.inspection, slot: "row-span-2", position: "object-[28%_center]" },
-  { photo: amaniPhotos.drying, slot: "", position: "object-center" },
-  { photo: amaniPhotos.van, slot: "", position: "object-[center_65%]" },
-];
+// Same three photos as the Tentang Kami page. The workshop is the only
+// landscape shot, so it runs the full width of the grid (at most max-w-xl,
+// 576px) on top; the two portraits share the row below as squares.
 ---
 
-<div
-  class={`grid grid-cols-[1.15fr_1fr] grid-rows-2 gap-3 sm:gap-4 h-[26rem] sm:h-[32rem] lg:h-[34rem] w-full ${className}`}
->
+<div class={`grid grid-cols-2 gap-3 sm:gap-4 w-full ${className}`}>
+  <figure class="col-span-2 relative overflow-hidden rounded-3xl bg-slate-200 aspect-16/10">
+    <Photo
+      src={workshop.src}
+      alt={workshop.alt}
+      widths={[480, 576, 768, 1152]}
+      sizes="(min-width: 640px) 576px, calc(100vw - 3rem)"
+      class="absolute inset-0 size-full object-cover object-[center_30%]"
+    />
+    <figcaption
+      class="absolute left-3 bottom-3 sm:left-4 sm:bottom-4 inline-flex items-center gap-2 rounded-full bg-white/90 backdrop-blur px-3.5 py-1.5 text-sm font-semibold text-amani-blue-dark shadow-sm"
+    >
+      <MapPin class="size-4 text-amani-blue" /> Workshop kami di Cisaat, Sukabumi
+    </figcaption>
+  </figure>
+
   {
-    tiles.map(({ photo, slot, position }) => (
-      <div class={`relative overflow-hidden rounded-3xl bg-slate-200 ${slot}`}>
-        <img
+    [dustBeating, loading].map((photo) => (
+      <div class="relative overflow-hidden rounded-3xl bg-slate-200 aspect-square">
+        <Photo
           src={photo.src}
           alt={photo.alt}
-          width={photo.width}
-          height={photo.height}
-          loading="lazy"
-          decoding="async"
-          class={`absolute inset-0 size-full object-cover ${position}`}
+          widths={[240, 360, 480, 560]}
+          sizes="(min-width: 640px) 280px, calc(50vw - 2rem)"
+          aspect={1}
+          class="absolute inset-0 size-full object-cover"
         />
       </div>
     ))

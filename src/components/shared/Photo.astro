@@ -1,0 +1,45 @@
+---
+import { Image } from "astro:assets";
+import type { HTMLAttributes } from "astro/types";
+import type { ImageSource } from "@/utils/images";
+
+/**
+ * astro:assets <Image> for a source that may be local or remote (see
+ * resolveImage). Remote photos need `inferSize` so Astro reads their size
+ * at build time; local imports already carry it.
+ */
+type Props = Omit<HTMLAttributes<"img">, "src" | "width" | "height"> & {
+  src: ImageSource;
+  alt: string;
+  /** Candidate widths for the srcset, in pixels. */
+  widths: number[];
+  /** How wide the image renders at each breakpoint, as in <img sizes>. */
+  sizes: string;
+  /**
+   * Width / height of the frame the photo is shown in, when that frame has a
+   * fixed ratio (aspect-4/5, aspect-16/10...). Every file in the srcset is then
+   * cropped to it, so a portrait photo in a landscape slot is not downloaded
+   * whole only to be cut away by object-cover.
+   */
+  aspect?: number;
+  /** WebP quality, 1-100; the site default is set in astro.config.mjs. */
+  quality?: number;
+};
+
+const { src, aspect, widths, ...rest } = Astro.props;
+
+const crop = aspect
+  ? (() => {
+      const width = Math.max(...widths);
+      return { width, height: Math.round(width / aspect), fit: "cover" as const };
+    })()
+  : {};
+---
+
+{
+  typeof src === "string" ? (
+    <Image src={src} inferSize widths={widths} {...crop} {...rest} />
+  ) : (
+    <Image src={src} widths={widths} {...crop} {...rest} />
+  )
+}

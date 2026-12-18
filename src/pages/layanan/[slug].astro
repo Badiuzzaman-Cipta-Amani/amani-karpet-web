@@ -19,6 +19,8 @@ import {
 } from "@/constants/jsonld";
 import { Whatsapp } from "simple-icons-astro";
 import { ArrowRight, Check, Truck } from "@lucide/astro";
+import Photo from "@/components/shared/Photo.astro";
+import { resolveImage, shareImageUrl } from "@/utils/images";
 
 export const getStaticPaths = (() =>
   services.map((service) => ({
@@ -37,13 +39,14 @@ const breadcrumbs = [
 const waUrl = whatsappUrl(
   `Halo Amani Laundry Karpet, saya mau pesan layanan cuci ${service.name.toLowerCase()}.`,
 );
-const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
+const image = resolveImage(service.image);
+const shareImage = await shareImageUrl(service.image, Astro.site);
 ---
 
 <MainLayout
   title={service.title}
   description={service.metaDescription}
-  ogImage={image}
+  ogImage={shareImage}
   ogImageAlt={service.alt}
   schema={[
     {
@@ -56,7 +59,7 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
       isPartOf: websiteRef,
       mainEntity: { "@id": serviceId(service.id) },
     },
-    serviceSchema(service),
+    serviceSchema(service, shareImage),
     breadcrumbSchema(breadcrumbs),
     faqSchema(service.faq),
   ]}
@@ -68,10 +71,7 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
       eyebrow={service.type}
       description={service.desc}
       breadcrumbs={breadcrumbs}
-      image={{
-        src: `${service.image}?w=1920&q=75&auto=format&fit=crop`,
-        alt: service.alt,
-      }}
+      image={{ src: image, alt: service.alt }}
     >
       {
         service.items && (
@@ -147,12 +147,13 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
         </div>
 
         <div class="aspect-4/5 rounded-3xl overflow-hidden bg-slate-100 lg:sticky lg:top-28">
-          <img
+          <!-- Right column of a 1.1fr/1fr split: ~550px on desktop. -->
+          <Photo
             src={image}
             alt={service.alt}
-            width="1200"
-            height="1500"
-            loading="lazy"
+            widths={[400, 550, 640, 800, 1100]}
+            aspect={4 / 5}
+            sizes="(min-width: 1280px) 550px, (min-width: 1024px) 45vw, calc(100vw - 3rem)"
             class="w-full h-full object-cover"
           />
         </div>
@@ -184,12 +185,12 @@ const image = `${service.image}?w=1200&q=80&auto=format&fit=crop`;
                 href={`/layanan/${s.id}/`}
                 class="group flex items-center gap-4 rounded-2xl border border-slate-200 p-4 hover:border-amani-blue-200 transition-colors"
               >
-                <img
-                  src={`${s.image}?w=200&q=80&auto=format&fit=crop`}
+                <Photo
+                  src={resolveImage(s.image)}
                   alt=""
-                  width="200"
-                  height="200"
-                  loading="lazy"
+                  widths={[64, 128]}
+                  aspect={1}
+                  sizes="64px"
                   class="size-16 rounded-xl object-cover shrink-0"
                 />
                 <span class="flex-1">

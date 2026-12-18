@@ -7,7 +7,8 @@ import ProcessSection from "@/components/shared/ProcessSection.astro";
 import StatsSection from "@/components/home/StatsSection.astro";
 import CTASection from "@/components/home/CTASection.astro";
 import { company } from "@/data/common.json";
-import AboutPhotos from "@/components/shared/AboutPhotos.astro";
+import { amaniPhotos } from "@/constants/photos";
+import { Image } from "astro:assets";
 import {
   breadcrumbSchema,
   businessRef,
@@ -20,6 +21,7 @@ import { ShieldCheck, Truck, Sparkles, HeartHandshake, MapPin, Clock } from "@lu
 const title = "Tentang Kami: Laundry Karpet di Cisaat, Sukabumi";
 const description =
   "Kenali Amani Laundry Karpet, laundry karpet Sukabumi di bawah PT Badiuzzaman Cipta Amani. Melayani rumah, kantor, hotel, kos, dan masjid, gratis antar jemput 3 km pertama.";
+const { workshop, dustBeating, loading } = amaniPhotos;
 const breadcrumbs = [
   { name: "Beranda", url: "/" },
   { name: "Tentang Kami", url: "/tentang-kami/" },
@@ -76,16 +78,54 @@ const values = [
     />
 
     <section class="bg-white py-20 lg:py-28 px-6">
-      <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
-        <AboutPhotos />
+      <div class="max-w-7xl mx-auto">
+        <h2
+          class="max-w-3xl text-3xl sm:text-4xl lg:text-5xl font-extrabold text-amani-blue-dark tracking-tight mb-10 lg:mb-14"
+        >
+          Kami membuka Amani karena mencuci karpet sendiri itu berat
+        </h2>
 
-        <div>
-          <h2
-            class="text-3xl sm:text-4xl font-extrabold text-amani-blue-dark tracking-tight mb-6"
+        <!--
+          Two columns on phones, three on desktop. The workshop photo is the only
+          landscape shot, so it spans two columns; the portraits sit at 3:4 and
+          set the row height, which crops the workshop gently to about 3:2.
+        -->
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
+          <figure
+            class="col-span-2 relative overflow-hidden rounded-3xl bg-slate-200 aspect-[4/3] lg:aspect-auto"
           >
-            Kami membuka Amani karena mencuci karpet sendiri itu berat
-          </h2>
-          <div class="space-y-5 text-slate-600 text-lg leading-relaxed">
+            <Image
+              src={workshop.src}
+              alt={workshop.alt}
+              widths={[480, 640, 848, 1280, 1696]}
+              sizes="(min-width: 1280px) 848px, (min-width: 1024px) 66vw, calc(100vw - 3rem)"
+              loading="eager"
+              class="absolute inset-0 size-full object-cover object-[center_35%]"
+            />
+            <figcaption
+              class="absolute left-3 bottom-3 sm:left-5 sm:bottom-5 inline-flex items-center gap-2 rounded-full bg-white/90 backdrop-blur px-4 py-2 text-sm font-semibold text-amani-blue-dark shadow-sm"
+            >
+              <MapPin class="size-4 text-amani-blue" /> Workshop kami di Cisaat, Sukabumi
+            </figcaption>
+          </figure>
+
+          {
+            [dustBeating, loading].map((photo) => (
+              <div class="relative overflow-hidden rounded-3xl bg-slate-200 aspect-[3/4]">
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  widths={[240, 360, 480, 720, 960]}
+                  sizes="(min-width: 1280px) 416px, (min-width: 1024px) 33vw, 50vw"
+                  class="absolute inset-0 size-full object-cover"
+                />
+              </div>
+            ))
+          }
+
+          <div
+            class="col-span-2 max-w-2xl flex flex-col justify-center pt-6 lg:pt-0 lg:pl-10 xl:pl-14 space-y-5 text-slate-600 text-lg lg:text-base xl:text-lg leading-relaxed"
+          >
             <p>
               Karpet basah sulit diangkat, butuh tempat luas untuk menjemur, dan bagian
               dalamnya sering tidak kering sehingga berbau apek. {company.name} mengambil

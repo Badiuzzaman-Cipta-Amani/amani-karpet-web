@@ -4,6 +4,7 @@ import { whatsappUrl } from "@/utils/whatsapp";
 import { Whatsapp } from "simple-icons-astro";
 import { ArrowRight } from "@lucide/astro";
 import { amaniPhotos } from "@/constants/photos";
+import { Image } from "astro:assets";
 
 // Copy comes from the service entry so this callout never drifts from its page.
 const service = services.find((s) => s.id === "home-service");
@@ -51,14 +52,15 @@ const waUrl = whatsappUrl(
     </div>
 
     <div class="relative aspect-[4/5] sm:aspect-square lg:aspect-auto bg-amani-blue order-first lg:order-none">
-      <img
+      <!-- Full card width on phones (4:5, then square from sm); the narrower
+           column of a 1.45fr/1fr split (~520px) on desktop. The photo is a 4:3
+           landscape, so a centred crop keeps both technicians in frame. -->
+      <Image
         src={amaniPhotos.homeService.src}
         alt={amaniPhotos.homeService.alt}
-        width={amaniPhotos.homeService.width}
-        height={amaniPhotos.homeService.height}
-        loading="lazy"
-        decoding="async"
-        class="absolute inset-0 size-full object-cover object-[40%_center]"
+        widths={[400, 640, 800, 1152]}
+        sizes="(min-width: 1280px) 520px, (min-width: 1024px) 41vw, 100vw"
+        class="absolute inset-0 size-full object-cover object-center"
       />
     </div>
   </div>

@@ -5,6 +5,7 @@ import WhatsAppFloat from "@/components/base/WhatsAppFloat.vue";
 import { AstroSeo } from "@astrolib/seo";
 import { Schema } from "astro-seo-schema";
 import Analytics from "@vercel/analytics/astro";
+import { Font } from "astro:assets";
 import { company } from "@/data/common.json";
 import {
   organizationSchema,
@@ -107,12 +108,9 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <!-- Keep the preload: pages whose LCP is text (home, layanan) measured
+         ~0.8 s slower without it, because the swap repaints the LCP text. -->
+    <Font cssVariable="--font-jakarta" preload />
     <Analytics />
     <style is:global>
       html {
@@ -120,7 +118,7 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
         scroll-padding-top: 5rem;
       }
       body {
-        font-family: "Plus Jakarta Sans", "Segoe UI", sans-serif;
+        font-family: var(--font-jakarta);
         color: #0f172a;
         background: #ffffff;
       }
@@ -137,6 +135,8 @@ const bingVerification = import.meta.env.PUBLIC_BING_SITE_VERIFICATION;
   </head>
   <body>
     <slot />
-    <WhatsAppFloat client:load />
+    <!-- No client directive: the button is a plain link, so it renders to
+         static HTML and ships none of Vue's ~60 KB runtime. -->
+    <WhatsAppFloat />
   </body>
 </html>

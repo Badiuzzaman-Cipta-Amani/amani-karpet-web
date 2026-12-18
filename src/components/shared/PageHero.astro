@@ -1,5 +1,7 @@
 ---
 import { ChevronRight } from "@lucide/astro";
+import Photo from "@/components/shared/Photo.astro";
+import type { ImageSource } from "@/utils/images";
 
 interface Props {
   title: string;
@@ -7,8 +9,12 @@ interface Props {
   description?: string;
   /** Trail from Beranda down to this page; the last item is the current page. */
   breadcrumbs: { name: string; url: string }[];
-  /** Photo behind the hero; a blue overlay keeps the text readable. */
-  image?: { src: string; alt: string };
+  /**
+   * Photo behind the hero; a blue overlay keeps the text readable. It is the
+   * page's LCP image, and under a 45-92% overlay quality 40 looks the same as
+   * 72 at about half the bytes.
+   */
+  image?: { src: ImageSource; alt: string };
 }
 
 const { title, eyebrow, description, breadcrumbs, image } = Astro.props;
@@ -18,13 +24,14 @@ const { title, eyebrow, description, breadcrumbs, image } = Astro.props;
   {
     image ? (
       <>
-        <img
+        <Photo
           src={image.src}
           alt={image.alt}
-          width="1920"
-          height="1080"
+          widths={[480, 768, 1024, 1366, 1920]}
+          sizes="100vw"
+          quality={40}
+          loading="eager"
           fetchpriority="high"
-          decoding="async"
           class="absolute inset-0 size-full object-cover"
         />
         <div class="page-hero-overlay absolute inset-0" aria-hidden="true" />

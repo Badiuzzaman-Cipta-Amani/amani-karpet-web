@@ -3,6 +3,8 @@ import { links as allLinks, company } from "@/data/common.json";
 import services from "@/data/services.json";
 import { whatsappUrl } from "@/utils/whatsapp";
 import { Menu, X, ChevronDown } from "@lucide/astro";
+import { Image } from "astro:assets";
+import logo from "@/assets/images/logo.png";
 
 interface Props {
   currentPage?: string;
@@ -33,11 +35,12 @@ const submenu: Record<string, { label: string; hint: string; url: string }[]> = 
       class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-6"
     >
       <a href="/" class="shrink-0" aria-label={`${company.name} - Beranda`}>
-        <img
-          src="/logo.png"
+        <Image
+          src={logo}
           alt={`Logo ${company.name}`}
-          width="1200"
-          height="823"
+          height={64}
+          densities={[1, 2]}
+          loading="eager"
           class="h-16 w-auto"
         />
       </a>

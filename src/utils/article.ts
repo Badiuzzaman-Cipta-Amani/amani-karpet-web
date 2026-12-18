@@ -1,4 +1,5 @@
 import type { CollectionEntry } from "astro:content"
+import { resolveImage } from "@/utils/images"
 
 const dateFormat = new Intl.DateTimeFormat("id-ID", { dateStyle: "long", timeZone: "Asia/Jakarta" })
 
@@ -9,8 +10,8 @@ export const formatDate = (date: Date) => dateFormat.format(date)
 export const readingMinutes = (body = "") =>
   Math.max(1, Math.round(body.split(/\s+/).filter(Boolean).length / 200))
 
-export const articleImage = (entry: CollectionEntry<"artikel">, width = 1200) =>
-  `${entry.data.image}?w=${width}&q=80&auto=format&fit=crop`
+/** The cover photo as an astro:assets source; render it with <Photo>. */
+export const articleImage = (entry: CollectionEntry<"artikel">) => resolveImage(entry.data.image)
 
 /** Newest first. */
 export const byNewest = (a: CollectionEntry<"artikel">, b: CollectionEntry<"artikel">) =>

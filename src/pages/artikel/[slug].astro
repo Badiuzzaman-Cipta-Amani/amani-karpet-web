@@ -11,6 +11,8 @@ import { articleImage, byNewest, formatDate, readingMinutes } from "@/utils/arti
 import { breadcrumbSchema, businessRef, serviceId, websiteRef, SITE } from "@/constants/jsonld";
 import { Whatsapp } from "simple-icons-astro";
 import { ArrowRight, ChevronRight, Truck } from "@lucide/astro";
+import Photo from "@/components/shared/Photo.astro";
+import { shareImageUrl } from "@/utils/images";
 
 export const getStaticPaths = (async () => {
   const articles = (await getCollection("artikel")).sort(byNewest);
@@ -28,7 +30,8 @@ const { Content, headings } = await render(article);
 const { title, description, publishedAt, updatedAt, imageAlt, tags } = article.data;
 const service = services.find((s) => s.id === article.data.service);
 const url = `${SITE}/artikel/${article.id}/`;
-const image = articleImage(article);
+const cover = articleImage(article);
+const image = await shareImageUrl(article.data.image, Astro.site);
 const toc = headings.filter((h) => h.depth === 2);
 const breadcrumbs = [
   { name: "Beranda", url: "/" },
@@ -98,11 +101,14 @@ const breadcrumbs = [
 
     <div class="max-w-4xl mx-auto px-6 -mt-2">
       <div class="aspect-16/9 rounded-3xl overflow-hidden bg-slate-100 shadow-xl shadow-amani-blue-dark/10 translate-y-6">
-        <img
-          src={image}
+        <!-- LCP image: max-w-4xl minus padding, so at most 848px wide. -->
+        <Photo
+          src={cover}
           alt={imageAlt}
-          width="1200"
-          height="675"
+          widths={[480, 640, 848, 1280, 1696]}
+          aspect={16 / 9}
+          sizes="(min-width: 896px) 848px, calc(100vw - 3rem)"
+          loading="eager"
           fetchpriority="high"
           class="w-full h-full object-cover"
         />
@@ -176,12 +182,12 @@ const breadcrumbs = [
             related.map((a) => (
               <article class="group relative">
                 <div class="aspect-16/10 rounded-2xl overflow-hidden bg-slate-200 mb-4">
-                  <img
-                    src={articleImage(a, 600)}
+                  <Photo
+                    src={articleImage(a)}
                     alt={a.data.imageAlt}
-                    width="600"
-                    height="375"
-                    loading="lazy"
+                    widths={[400, 600, 640, 800]}
+                    aspect={16 / 10}
+                    sizes="(min-width: 1280px) 395px, (min-width: 768px) 31vw, calc(100vw - 3rem)"
                     class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

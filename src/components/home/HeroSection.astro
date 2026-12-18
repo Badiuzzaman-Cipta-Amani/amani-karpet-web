@@ -3,6 +3,8 @@ import { whatsappUrl } from "@/utils/whatsapp";
 import { Whatsapp } from "simple-icons-astro";
 import { Truck, WashingMachine, Smile, Star } from "@lucide/astro";
 import stats from "@/data/stats.json";
+import { Image } from "astro:assets";
+import heroPhoto from "@/assets/images/hero.webp";
 
 const rotatingWords = ["Masjid", "Hotel", "Rumah", "Kantor"];
 
@@ -89,15 +91,17 @@ const highlights = [
         aria-hidden="true"
       >
       </div>
-      <img
-        src="/images/hero.webp"
+      <!-- LCP image on the home page. The figure is max-w-md (448px) on phones,
+           max-w-lg (512px) from sm, w-120 (480px) at lg and w-xl (576px) at xl. -->
+      <Image
+        src={heroPhoto}
         alt="Petugas Amani Laundry Karpet memanggul gulungan karpet"
-        width="3428"
-        height="3300"
+        widths={[360, 448, 576, 640, 768, 960, 1152]}
+        sizes="(min-width: 1280px) 576px, (min-width: 1024px) 480px, (min-width: 640px) 512px, min(100vw - 3rem, 448px)"
         class="hero-person hero-reveal relative block w-full h-auto"
         style="--d: 0s"
+        loading="eager"
         fetchpriority="high"
-        decoding="async"
       />
       {
         highlights.map(({ value, label, Icon, position }, i) => (
